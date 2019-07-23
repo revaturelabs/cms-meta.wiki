@@ -6,3 +6,5 @@ CMS is a repository management system
 
 ## How to use CMS?
 
+## Interested in CMS?
+[Start up documentation](https://github.com/revaturelabs/cms-meta/wiki/Startup-Documentation)
