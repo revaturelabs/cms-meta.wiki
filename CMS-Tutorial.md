@@ -13,7 +13,7 @@
   * What the Subject of the repository pertains to.
 * Description
   * A short description about your repository
-* Radio buttons:
+* Radio Buttons:
   * Code
   * Document
   * Powerpoint
@@ -21,6 +21,12 @@
 * Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 
 ## Content Finder
+### Fields
+* Title
+* Radio Buttons:
+* Subjects
+
+Once you've applied the appropriate fields, clicking find content should return the repositories specified by your fields.
 
 ## Module Creation
 
