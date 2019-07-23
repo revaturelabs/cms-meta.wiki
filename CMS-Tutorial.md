@@ -6,7 +6,13 @@
 ## Content Creation
 ### Fields
 * Title
-* 
+* URL
+* Subjects
+* Description
+* Radio buttons:
+* * Code
+* * Document
+* * Powerpoint
 
 ## Content Finder
 
