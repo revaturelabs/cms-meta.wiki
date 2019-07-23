@@ -29,5 +29,10 @@
 Once you've applied the appropriate fields, clicking find content should return the repositories specified by your fields.
 
 ## Module Creation
+### Fields
+* Subject
+  * The name of the subject you wish to create.
+Clicking on the create module button will create the module within CMS.
 
 ## Module Index
+This page shows an index of all the modules within CMS. Clicking on a module shows all the repositories associated with the module.
