@@ -12,7 +12,7 @@
 * **EUREKA_URL** - Url to the discovery service
 
 ## Zuul Default Zone
-* You'll want to change your Zuul's to wherever you are hosting your Eureka(discover) server.
+* You'll want to set your Zuul's defautZone to wherever you are hosting your Eureka(discovery) server.
 
 ## Application Server (CMSForce)
 * Set your datasource to the your database 
