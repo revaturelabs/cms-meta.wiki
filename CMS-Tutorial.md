@@ -1,5 +1,5 @@
 # Pages
-* [Content Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#fields)
+* [Content Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-creation)
 * [Content Finder](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-finder)
 * [Module Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-creation)
 * [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-index)
