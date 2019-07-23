@@ -1,8 +1,8 @@
 # Pages
-* Content Creation
-* Content Finder
-* Module Creation
-* Module Index
+* [Content Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#fields)
+* [Content Finder](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial/_edit#content-finder)
+* [Module Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial/_edit#module-creation)
+* [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial/_edit#module-index)
 ## Content Creation
 ### Fields
 * Title
@@ -30,8 +30,7 @@
    * Document
    * Powerpoint
 * Subjects
-  * What subjects you wish to look for.
-
+ * What subjects you wish to look for.
 Once you've applied the appropriate fields, clicking find content should return the repositories specified by your fields.
 
 ## Module Creation
