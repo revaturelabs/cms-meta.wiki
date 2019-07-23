@@ -4,6 +4,7 @@
 * [Module Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-creation)
 * [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-index)
 ## Content Creation
+* Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 ### Fields
 * Title
   * The name of the repository
@@ -18,9 +19,9 @@
   * Document
   * Powerpoint
   * All
-* Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 
 ## Content Finder
+* Once you've applied the appropriate fields, clicking find content should return the repositories specified by your fields.
 ### Fields
 * Title
   * The name of a repository
@@ -31,13 +32,12 @@
    * Powerpoint
 * Subjects
  * What subjects you wish to look for.
-Once you've applied the appropriate fields, clicking find content should return the repositories specified by your fields.
 
 ## Module Creation
+* Clicking on the create module button will create the module within CMS.
 ### Fields
 * Subject
   * The name of the subject you wish to create.
-Clicking on the create module button will create the module within CMS.
 
 ## Module Index
 This page shows an index of all the modules within CMS. Clicking on a module shows all the repositories associated with the module.
