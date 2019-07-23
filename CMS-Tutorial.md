@@ -23,8 +23,14 @@
 ## Content Finder
 ### Fields
 * Title
+  * The name of a repository
 * Radio Buttons:
+  * Look for repositories that specifically contain
+   * Code
+   * Document
+   * Powerpoint
 * Subjects
+  * What subjects you wish to look for.
 
 Once you've applied the appropriate fields, clicking find content should return the repositories specified by your fields.
 
