@@ -6,7 +6,7 @@
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
 
-###Generating a local database
+### Generating a local database
 * Run this script: 
 
 ### Eureka Default Zone
