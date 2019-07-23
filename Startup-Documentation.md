@@ -6,8 +6,8 @@
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
 
-## Generating a Local Database
-### Run this script: 
+## Generate a Local Database
+### Run this script 
 
 ### Eureka Default Zone
 * **EUREKA_URL** - Url to the discovery service
