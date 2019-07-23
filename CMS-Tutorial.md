@@ -6,13 +6,17 @@
 ## Content Creation
 ### Fields
 * Title
+  * The name of the repository
 * URL
+  * The URL to link the repository to CMS
 * Subjects
+  * What the Subject of the repository pertains to.
 * Description
+  * A short description about your repository
 * Radio buttons:
-* * Code
-* * Document
-* * Powerpoint
+  * Code
+  * Document
+  * Powerpoint
 
 ## Content Finder
 
