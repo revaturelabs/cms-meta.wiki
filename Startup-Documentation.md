@@ -9,5 +9,5 @@
 ## Generate a Local Database
 ### Run this script 
 
-### Eureka Default Zone
+## Eureka Default Zone
 * **EUREKA_URL** - Url to the discovery service
