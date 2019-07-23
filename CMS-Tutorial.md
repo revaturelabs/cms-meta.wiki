@@ -17,6 +17,8 @@
   * Code
   * Document
   * Powerpoint
+  * All
+* Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 
 ## Content Finder
 
