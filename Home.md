@@ -8,3 +8,4 @@ Ever found yourself staring a large list of repositories and wondering which one
 [Tutorial](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial)
 ## Interested in CMS?
 [Start up documentation](https://github.com/revaturelabs/cms-meta/wiki/Startup-Documentation)
+## Technologies
