@@ -1,10 +1,5 @@
 ## Front End
-* Angular
-* HTML5
-* CSS3
-* TypeScript
-* JavaScript
-* AJAX
+Angular, HTML5, CSS3, TypeScript, JavaScript, AJAX
 ## Back End
 * Eclipse IDE
 * SpringBoot
