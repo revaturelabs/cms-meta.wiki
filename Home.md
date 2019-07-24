@@ -9,3 +9,4 @@ Ever found yourself staring a large list of repositories and wondering which one
 ## Interested in CMS?
 [Start up documentation](https://github.com/revaturelabs/cms-meta/wiki/Startup-Documentation)
 ## Technologies
+[Technologies](https://github.com/revaturelabs/cms-meta/wiki/Technologies)
