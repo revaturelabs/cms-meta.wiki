@@ -42,6 +42,13 @@ Please have the following downloaded and installed before continuing:
 ## Application Server (CMSForce)
 * Set your datasource to the your database 
 
+## Run the services:
+  - If you set up windows, or OS environment variables, you need to restart your IDE for the program to have access to the OS environment variables.
+  - In STS, all of the services must be ran as a Spring Boot App
+   1. First, run Eureka
+   2. Second, run ConfigServer
+   3. Do other things?
+
 ## Running the Angular front end
   1. In a command line, navigate to the frontend directory of cms-meta
   2. Install the dependencies:
