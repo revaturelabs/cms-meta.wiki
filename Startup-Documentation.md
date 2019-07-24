@@ -2,7 +2,7 @@
 
 ## **Environment** 
 Please have the following downloaded and installed before continuing:
-Java 8, Maven, STS (Or Eclipse but will require additional instructions) Angular CLI, npm, and Git
+- Java 8, Maven, STS (Or Eclipse but will require additional instructions) Angular CLI, npm, and Git
 
 ## Generate a Local Database
 
