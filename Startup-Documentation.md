@@ -18,10 +18,13 @@ Please have the following downloaded and installed before continuing:
     `npm i -g meta`
   2. Create a new directory for your meta project mkdir: [folder name]
   3. Initialize a new git repository in your new dir: 
+
     `cd [folder name]` && `git init`
   4. Initialize your new repository as a meta repo: 
+
     `meta init`
   5. Clone the meta repository
+
     `meta git clone https://github.com/revaturelabs/cms-meta.git
     `cd cms-meta`
     
