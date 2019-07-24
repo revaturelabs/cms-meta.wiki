@@ -12,6 +12,24 @@ Java 8, Maven, STS (Or Eclipse but will require additional instructions) Angular
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
 
+## Clone the project repositories to your local machine:
+  1. Install meta (this allows you to run git commands across multiple repos):
+
+    `npm i -g meta`
+  2. Create a new directory for your meta project mkdir: [folder name]
+  3. Initialize a new git repository in your new dir: 
+    `cd [folder name]` && `git init`
+  4. Initialize your new repository as a meta repo: 
+    `meta init`
+  5. Clone the meta repository
+    `meta git clone https://github.com/revaturelabs/cms-meta.git
+    `cd cms-meta`
+    
+## Set up work-space for STS
+   
+   1. In STS, got to file -> open projects from file system
+   2. Import all projects from cms-meta
+
 ## Eureka Default Zone
 * **EUREKA_URL** - Url to the discovery service
 
