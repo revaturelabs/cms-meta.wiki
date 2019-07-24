@@ -1,11 +1,11 @@
-# Front End
+## Front End
 * Angular
 * HTML5
 * CSS3
 * TypeScript
 * JavaScript
 * AJAX
-# Back End
+## Back End
 * Eclipse IDE
 * SpringBoot
 * Java
@@ -13,10 +13,10 @@
 * SpringData
 * Hibernate
 * AspectJ
-# Database
+## Database
 * Oracle SQL
 * RDS
-# DevOps
+## DevOps
 * CloudFront
 * S3
 * EC2
@@ -24,7 +24,7 @@
 * Maven
 * Apache Tomcat,
 * MicroServices
-# Testing
+## Testing
 * Protractor (Angular)
 * Cucumber (Java)
 * JUnit5 (Services)
