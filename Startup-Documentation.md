@@ -1,4 +1,4 @@
-### The following will walk you through how to get started with development on this application
+## The following will walk you through how to get started with development on this application
 
 ## **Environment** 
 Please have the following downloaded and installed before continuing:
