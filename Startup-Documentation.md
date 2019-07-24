@@ -41,3 +41,15 @@ Please have the following downloaded and installed before continuing:
 
 ## Application Server (CMSForce)
 * Set your datasource to the your database 
+
+## Running the Angular front end
+  1. In a command line, navigate to the frontend directory of cms-meta
+  2. Install the dependencies:
+    
+    `npm install`
+
+  3. Run the Angular development server
+
+    `ng serve 
+
+  4. In your browser, navigate to http://localhost:4200/
