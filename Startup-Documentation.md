@@ -49,7 +49,7 @@ Please have the following downloaded and installed before continuing:
    2. Second, run ConfigServer
    3. Do other things?
 
-## Running the Angular front end
+## Run the Angular front end
   1. In a command line, navigate to the frontend directory of cms-meta
   2. Install the dependencies:
     
