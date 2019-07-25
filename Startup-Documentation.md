@@ -45,7 +45,7 @@ Please have the following downloaded and installed before continuing:
 ## Run the services:
   - If you set up windows, or OS environment variables, you need to restart your IDE for the program to have access to the OS environment variables.
   - In STS, all of the services must be ran as a Spring Boot App
-   1. Run Eureka Discovery Service
+   1. Run Eureka Discovery Service (You may have to do Run -> Run Configurations -> search x2 -> Apply if your program can't find main)
    2. Run Config Server
    3. Run Zuul Gateway Service
    4. Run Content Service
