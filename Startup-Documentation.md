@@ -15,31 +15,33 @@ Please have the following downloaded and installed before continuing:
 ## Clone the project repositories to your local machine:
   1. Install meta (this allows you to run git commands across multiple repos):
 
-    `npm i -g meta`
-  2. Create a new directory for your meta project mkdir: [folder name]
+     `npm i -g meta`
+  2. Create a new directory for your meta project `mkdir: [folder name]`
   3. Initialize a new git repository in your new dir: 
 
-    `cd [folder name]` && `git init`
+     `cd [folder name]` && `git init` 
   4. Initialize your new repository as a meta repo: 
 
-    `meta init`
+     `meta init`
   5. Clone the meta repository
 
-    `meta git clone https://github.com/revaturelabs/cms-meta.git
-    `cd cms-meta`
+     `meta git clone https://github.com/revaturelabs/cms-meta.git`
+     
+     `cd cms-meta`
     
 ## Set up work-space for STS
    
    1. In STS, got to file -> open projects from file system
    2. Import all projects from cms-meta
 
-## Eureka Default Zone
+### Eureka Default Zone
 * **EUREKA_URL** - Url to the discovery service
 
-## Zuul Default Zone
+### Config Server
+### Zuul Default Zone
 * You'll want to set your Zuul's defautZone to wherever you are hosting your Eureka(discovery) server.
 
-## Application Server (CMSForce)
+### Application Server (CMSForce)
 * Set your datasource to the your database 
 
 ## Run the services:
@@ -55,10 +57,10 @@ Please have the following downloaded and installed before continuing:
   1. In a command line, navigate to the frontend directory of cms-meta
   2. Install the dependencies:
     
-    `npm install`
+     `npm install`
 
   3. Run the Angular development server
 
-    `ng serve 
+     `ng serve` 
 
   4. In your browser, navigate to http://localhost:4200/
