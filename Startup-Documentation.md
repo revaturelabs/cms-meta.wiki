@@ -38,6 +38,8 @@ Please have the following downloaded and installed before continuing:
 * **EUREKA_URL** - Url to the discovery service
 
 ### Config Server
+* Centralized configuration
+
 ### Zuul Default Zone
 * You'll want to set your Zuul's defautZone to wherever you are hosting your Eureka(discovery) server.
 
