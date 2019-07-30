@@ -2,7 +2,7 @@
 
 ## **Environment** 
 Please have the following downloaded and installed before continuing:
-- Java 8, Maven, STS (Or Eclipse but will require additional instructions) Angular CLI, npm, and Git
+- Java 8, Maven, STS (Or Eclipse but will require additional instructions), Angular CLI, npm, and Git
 
 ## Generate a Local Database
 
@@ -46,7 +46,7 @@ Please have the following downloaded and installed before continuing:
   - If you set up windows, or OS environment variables, you need to restart your IDE for the program to have access to the OS environment variables.
   - In STS, all of the services must be ran as a Spring Boot App
    1. Run -> Run Configurations -> Profile: local -> Apply for all 4 services
-   2. Run Eureka Discovery Service (Run -> Run Configurations -> search x2 -> Apply if your program can't find main)
+   2. Run Eureka Discovery Service
    3. Run Config Server
    4. Run Zuul Gateway Service
    5. Run Content Service
