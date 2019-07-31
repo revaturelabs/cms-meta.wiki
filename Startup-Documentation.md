@@ -47,7 +47,7 @@ Please have the following downloaded and installed before continuing:
 * Set your datasource to the your database 
 
 ## Run the services:
-  - If you set up windows, or OS environment variables, you need to restart your IDE for the program to have access to the OS environment variables.
+  - If you set up windows, or OS environment variables, you will have to restart STS for it to have access to the OS environment variables if STS was running during setup.
   - In STS, all of the services must be ran as a Spring Boot App
    1. Run -> Run Configurations -> Profile: local -> Apply for all 4 services
    2. Run Eureka Discovery Service
