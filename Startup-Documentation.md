@@ -29,6 +29,7 @@ https://raw.githubusercontent.com/revaturelabs/cms-content-service/dev/scripts/C
      `meta git clone https://github.com/revaturelabs/cms-meta.git`
      
      `cd cms-meta`
+  6. Create branches based off dev for each repository.
     
 ## Set up work-space for STS
    
@@ -36,7 +37,7 @@ https://raw.githubusercontent.com/revaturelabs/cms-content-service/dev/scripts/C
    2. Import all projects from cms-meta
 
 ### Eureka Default Zone
-* **EUREKA_URL** - Url to the discovery service
+* Discovery service
 
 ### Config Server
 * Centralized configuration
@@ -45,8 +46,7 @@ https://raw.githubusercontent.com/revaturelabs/cms-content-service/dev/scripts/C
 * You'll want to set your Zuul's defautZone to wherever you are hosting your Eureka(discovery) server.
 
 ### Application Server (CMSForce)
-* Set your datasource to the your database 
-
+* Content service
 ## Run the services:
   - If you set up windows, or OS environment variables, you will have to restart STS for it to have access to the OS environment variables if STS was running during setup.
   - In STS, all of the services must be ran as a Spring Boot App
