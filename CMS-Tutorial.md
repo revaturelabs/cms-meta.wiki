@@ -44,7 +44,7 @@ Clicking on the create module button will create the module within CMS.
 This page shows an index of all the modules within CMS. Clicking on a module shows all the repositories associated with the module.
 
 ## Reports
-This purpose of this page is to show stats about the content that currently exists and is tracked by CMS. This page answers the following questions: 
+This purpose of this page is to show stats about the content that currently exists and is tracked by CMS. This page also  answers the following questions: 
 
 * How many code examples
 * How many lecture notes
