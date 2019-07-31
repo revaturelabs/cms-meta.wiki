@@ -12,6 +12,7 @@ https://raw.githubusercontent.com/revaturelabs/cms-content-service/dev/scripts/C
 * **DB_URL** - Url connection to the database
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
+* **EUREKA_URL** - Url to the discovery service
 
 ## Clone the project repositories to your local machine:
   1. Install meta (this allows you to run git commands across multiple repos):
