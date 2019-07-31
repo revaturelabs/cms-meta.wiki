@@ -3,6 +3,7 @@
 * [Content Finder](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-finder)
 * [Module Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-creation)
 * [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-index)
+* [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#reports)
 ## Content Creation
 Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 ### Fields
@@ -40,4 +41,7 @@ Clicking on the create module button will create the module within CMS.
   * The name of the subject you wish to create.
 
 ## Module Index
+This page shows an index of all the modules within CMS. Clicking on a module shows all the repositories associated with the module.
+
+## Reports
 This page shows an index of all the modules within CMS. Clicking on a module shows all the repositories associated with the module.
