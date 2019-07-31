@@ -5,6 +5,7 @@ Please have the following downloaded and installed before continuing:
 - Java 8, Maven, STS (Or Eclipse but will require additional instructions), Angular CLI, npm, Git, SQL Developer, and RDS
 
 ## Generate a Local Database
+https://raw.githubusercontent.com/revaturelabs/cms-content-service/dev/scripts/CMSForceSQL.sql
 
 ## Setup Environment Variables
 ### Database Environment Variables
