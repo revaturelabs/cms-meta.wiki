@@ -8,7 +8,7 @@ Please have the following downloaded and installed before continuing:
 https://raw.githubusercontent.com/revaturelabs/cms-content-service/dev/scripts/CMSForceSQL.sql
 
 ## Setup Environment Variables
-### Database Environment Variables
+### Environment Variables
 * **DB_URL** - Url connection to the database
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
