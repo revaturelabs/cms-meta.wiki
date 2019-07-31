@@ -3,7 +3,7 @@
 * [Content Finder](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-finder)
 * [Module Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-creation)
 * [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-index)
-* [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#reports)
+* [Reports](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#reports)
 ## Content Creation
 Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 ### Fields
