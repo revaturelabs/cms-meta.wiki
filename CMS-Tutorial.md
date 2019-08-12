@@ -1,9 +1,12 @@
 # Pages
+* [Registration] (https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#registration)
+* [Login] (https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#login)
 * [Content Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-creation)
 * [Content Finder](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-finder)
 * [Module Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-creation)
 * [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-index)
 * [Reports](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#reports)
+* [Approve/Deny] (https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#Approve/Deny)
 ## Content Creation
 Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 ### Fields
