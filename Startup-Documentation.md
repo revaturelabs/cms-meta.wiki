@@ -10,18 +10,18 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 ## Clone the project repositories to your local machine:
 
   1. Open Git-Bash or similar console
-  2. CD into the location you want to setup the project
-  3. Install meta (this allows you to run git commands across multiple repos):
+  2. CD into the location you want to set up the project
+  3. Install meta (this allows you to run git commands across multiple repositories):
 
      `npm i -g meta`
-  4. Create a new directory for your meta project `mkdir: [folder name]`
+  4. Create a new directory for your meta-project `mkdir: [folder name]`
   5. Initialize a new git repository in your new dir: 
 
      `cd [folder name]` && `git init` 
   6. Initialize your new repository as a meta repo: 
 
      `meta init`
-  7. Clone the meta repository
+  7. Clone the meta-repository
 
      `meta git clone https://github.com/revaturelabs/cms-meta.git`
      
@@ -58,7 +58,7 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 * Add **spring_profile_active** - local
 
 ### Setup Content Service Environment Variables
-* add the following to the environment variables tab:
+Add the following to the environment variables tab:
 * **DB_URL** - Url connection to the database
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
