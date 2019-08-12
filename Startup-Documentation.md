@@ -91,5 +91,3 @@ Add the following to the environment variables tab:
      `ng serve` 
 
   4. In your browser, navigate to http://localhost:4200/
-
-### In the case that there is a new repository given follow these steps:
