@@ -55,6 +55,8 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 * **DB_PASS** - Password for the database
 * **EUREKA_URL** - Url to the discovery service
 
+### Authentication-Service
+* Login and registration features
 
 ## Run the services:
   - If you set up windows, or OS environment variables, you will have to restart STS for it to have access to the OS environment variables if STS was running during setup.
