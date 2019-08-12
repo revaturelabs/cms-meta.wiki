@@ -7,6 +7,10 @@
 * [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-index)
 * [Reports](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#reports)
 * [Approve/Deny] (https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#Approve/Deny)
+## Registration
+Once all these fields have been filled out, clicking submit will add the user to the system.
+### Fields
+
 ## Content Creation
 Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 ### Fields
