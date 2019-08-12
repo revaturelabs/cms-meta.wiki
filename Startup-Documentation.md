@@ -50,6 +50,7 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 * Content service
 
 ### Setup Content Service Environment Variables
+* Right click on the service, run as configurations, navigate to the environment variables tab and add the following:
 * **DB_URL** - Url connection to the database
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
