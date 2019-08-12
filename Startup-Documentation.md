@@ -5,16 +5,7 @@ Please have the following downloaded and installed before continuing:
 - Java 8, Maven, STS (Or Eclipse but will require additional instructions), Angular CLI, npm, Git, SQL Developer, and RDS
 
 ## Generate a Local Database
-//https://raw.githubusercontent.com/revaturelabs/cms-content-service/dev/scripts/CMSForceSQL.sql
-
 https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-content/scripts/CMSForceSQL.sql
-
-## Setup Environment Variables
-### Environment Variables
-* **DB_URL** - Url connection to the database
-* **DB_USER** - Username for the database
-* **DB_PASS** - Password for the database
-* **EUREKA_URL** - Url to the discovery service
 
 ## Clone the project repositories to your local machine:
   1. Install meta (this allows you to run git commands across multiple repos):
@@ -50,6 +41,15 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 
 ### Application Server (CMSForce)
 * Content service
+
+## Setup Content Service Environment Variables
+### Environment Variables
+* **DB_URL** - Url connection to the database
+* **DB_USER** - Username for the database
+* **DB_PASS** - Password for the database
+* **EUREKA_URL** - Url to the discovery service
+
+
 ## Run the services:
   - If you set up windows, or OS environment variables, you will have to restart STS for it to have access to the OS environment variables if STS was running during setup.
   - In STS, all of the services must be ran as a Spring Boot App
