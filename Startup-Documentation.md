@@ -67,6 +67,8 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 
 ### Authentication-Service
 * Login and registration features
+* Navigate to the environment variables tab
+* Add **spring_profile_active** - local
 
 ## Run the services:
   - If you set up windows, or OS environment variables, you will have to restart STS for it to have access to the OS environment variables if STS was running during setup.
@@ -76,6 +78,7 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
    3. Run Config Server
    4. Run Zuul Gateway Service
    5. Run Content Service
+   6. Run Authentication-Service
 
 ## Run the Angular front end
   1. In a command line, navigate to the frontend directory of cms-meta
