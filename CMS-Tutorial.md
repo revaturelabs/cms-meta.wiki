@@ -10,9 +10,16 @@
 ## Registration
 Once all these fields have been filled out, clicking submit will add the user to the system.
 ### Fields
+* First Name
+* Last Name
+* Email 
+  * which will be used to log in the user
+*Password
+  * which is encrypted on its way to the database
 
 ## Login
 * After inputting the email and password of the account you want to enter, clicking submit will log the user in.
+
 ## Content Creation
 Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 ### Fields
