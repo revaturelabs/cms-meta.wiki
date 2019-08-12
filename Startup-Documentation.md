@@ -8,22 +8,29 @@ Please have the following downloaded and installed before continuing:
 https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-content/scripts/CMSForceSQL.sql
 
 ## Clone the project repositories to your local machine:
-  1. Install meta (this allows you to run git commands across multiple repos):
+
+  1. Open Git-Bash or similar console
+  2. CD into the location you want to setup the project
+  3. Install meta (this allows you to run git commands across multiple repos):
 
      `npm i -g meta`
-  2. Create a new directory for your meta project `mkdir: [folder name]`
-  3. Initialize a new git repository in your new dir: 
+  4. Create a new directory for your meta project `mkdir: [folder name]`
+  5. Initialize a new git repository in your new dir: 
 
      `cd [folder name]` && `git init` 
-  4. Initialize your new repository as a meta repo: 
+  6. Initialize your new repository as a meta repo: 
 
      `meta init`
-  5. Clone the meta repository
+  7. Clone the meta repository
 
      `meta git clone https://github.com/revaturelabs/cms-meta.git`
      
      `cd cms-meta`
-  6. Create branches based off dev for each repository.
+
+  8. Create a new branch for each repository
+
+  9. Checkout each repository to local:
+     `meta git checkout local`
     
 ## Set up work-space for STS
    
