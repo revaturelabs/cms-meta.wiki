@@ -23,7 +23,7 @@ Once all these fields have been filled out, clicking submit will add the user to
 * After inputting the email and password of the account you want to enter, clicking submit will log the user in.
 
 ## Content Creation
-Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
+Must be logged in to access. Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 ### Fields
 * Title
   * The name of the repository
@@ -53,7 +53,7 @@ Once you've applied the appropriate fields, clicking find content should return 
  * What subjects you wish to look for.
 
 ## Module Creation
-Clicking on the create module button will create the module within CMS.
+Must be logged in to access. Clicking on the create module button will create the module within CMS.
 ### Fields
 * Subject
   * The name of the subject you wish to create.
