@@ -42,8 +42,7 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 ### Application Server (CMSForce)
 * Content service
 
-## Setup Content Service Environment Variables
-### Environment Variables
+### Setup Content Service Environment Variables
 * **DB_URL** - Url connection to the database
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
