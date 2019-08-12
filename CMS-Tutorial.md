@@ -6,11 +6,13 @@
 * [Module Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-creation)
 * [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-index)
 * [Reports](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#reports)
-* [Approve/Deny] (https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#Approve/Deny)
+* [Approve/Deny](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#Approve/Deny)
 ## Registration
 Once all these fields have been filled out, clicking submit will add the user to the system.
 ### Fields
 
+##Login
+* After inputting the email and password of the account you want to enter, clicking submit will log the user in.
 ## Content Creation
 Once all of these fields have been filled out, clicking submit will add the repository for CMS to manage.
 ### Fields
@@ -58,3 +60,6 @@ This purpose of this page is to show stats about the content that currently exis
 * How many different modules
 * Average amount of resources per module
 * Time graph of total content (contributions) - this will just be for sum of all content
+
+## Approve/Deny
+Only QC users can access this page. It will show all the content in the database. It is filterable by its status (APPROVED/DENIED/PENDING). The user can approve or deny any piece of content and it will update in the database.
