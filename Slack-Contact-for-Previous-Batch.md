@@ -2,4 +2,7 @@ If any questions are needed for the next batch, We can be contacted through slac
 
 Dustin Martin, 
 Wolfe Magnus,  
-Eugene Allen Rankin
+Eugene Allen Rankin,
+Rayan Fradj,
+T Miles
+
