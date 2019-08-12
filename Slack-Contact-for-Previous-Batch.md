@@ -1,4 +1,4 @@
-If any questions are needed for the next batch, We can be contacted through slack
+If any questions are needed for the next batch, we can be contacted through slack
 
 Dustin Martin, 
 Wolfe Magnus,  
