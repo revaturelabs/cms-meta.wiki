@@ -66,6 +66,7 @@ Add the following to the environment variables tab:
 * **spring_profile_active** - local
 
 ### Authentication-Service
+* User service
 * Login and registration features
 * Navigate to the environment variables tab
 * Add **spring_profile_active** - local
