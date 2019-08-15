@@ -48,22 +48,22 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 ### Eureka Default Zone
 * Discovery service
 * Right-click on the service, run as configurations, make sure that it is showing the correct service, navigate to the environment variables tab
-* Add **spring_profile_active** as the name and **local** as the value
+* Add **spring_profiles_active** as the name and **local** as the value
 
 ### Config Server
 * Centralized configuration
 * Navigate to the environment variables tab
-* Add **spring_profile_active** - local
+* Add **spring_profiles_active** - local
 
 ### Zuul Default Zone
 * You'll want to set your Zuul's defautZone to wherever you are hosting your Eureka(discovery) server.
 * Navigate to the environment variables tab
-* Add **spring_profile_active** - local
+* Add **spring_profiles_active** - local
 
 ### Application Server (CMSForce)
 * Content service
 * Navigate to the environment variables tab
-* Add **spring_profile_active** - local
+* Add **spring_profiles_active** - local
 
 ### Setup Content Service Environment Variables
 Add the following to the environment variables tab:
@@ -71,13 +71,13 @@ Add the following to the environment variables tab:
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
 * **EUREKA_URL** - Url to the discovery service
-* **spring_profile_active** - local
+* **spring_profiles_active** - local
 
 ### Authentication-Service
 * User service
 * Login and registration features
 * Navigate to the environment variables tab
-* Add **spring_profile_active** - local
+* Add **spring_profiles_active** - local
 
 ## Run the services:
   - If you set up windows, or OS environment variables, you will have to restart STS for it to have access to the OS environment variables if STS was running during setup.
