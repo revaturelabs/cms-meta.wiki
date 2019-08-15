@@ -29,11 +29,11 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
   
   8. Checkout each repository to dev (except cms-config): 
 
-     'meta git checkout dev'
+     `meta git checkout dev`
 
   9. Create a new branch for each repository:
 
-     in each repository (except cms-config): 'git checkout -b [name-of-new-branch]'
+     in each repository (except cms-config): `git checkout -b [name-of-new-branch]`
 
      Direct interaction with the dev branch is restricted, 
      so a new branch must be created to interact with existing code.
