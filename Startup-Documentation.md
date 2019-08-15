@@ -26,11 +26,19 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
      `meta git clone https://github.com/revaturelabs/cms-meta.git`
      
      `cd cms-meta`
+  
+  8. Checkout each repository to dev (except cms-config): 
 
-  8. Create a new branch for each repository
+     'meta git checkout dev'
 
-  9. Checkout each repository to local:
-     `meta git checkout local`
+  9. Create a new branch for each repository:
+
+     in each repository (except cms-config): 'git checkout -b [name-of-new-branch]'
+
+     Direct interaction with the dev branch is restricted, 
+     so a new branch must be created to interact with existing code.
+
+     There should be one shared branch per feature.  
     
 ## Set up work-space for STS
    
