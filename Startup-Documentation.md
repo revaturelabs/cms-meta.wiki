@@ -14,7 +14,7 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
   3. Install meta (this allows you to run git commands across multiple repositories):
 
      `npm i -g meta`
-  4. Create a new directory for your meta-project `mkdir: [folder name]`
+  4. Create a new directory for your meta-project `mkdir [folder name]`
   5. Initialize a new git repository in your new dir: 
 
      `cd [folder name]` && `git init` 
