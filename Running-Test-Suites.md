@@ -2,7 +2,7 @@
 
 The following includes documentation regarding running test suites and debugging within the front and back-end layers of CMS Force.
 
-# PAGES
+# Pages
 
 
 
