@@ -5,6 +5,7 @@
 * [Content Finder](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-finder)
 * [Module Creation](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-creation)
 * [Module Index](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#module-index)
+* [Deletion](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#deletion)
 * [Reports](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#reports)
 * [Approve/Deny](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#Approve-Deny)
 ## Registration
