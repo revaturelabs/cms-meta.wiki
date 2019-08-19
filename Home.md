@@ -8,5 +8,5 @@ CMS is a repository management system. CMS act as a central repository for other
 [Start up documentation](https://github.com/revaturelabs/cms-meta/wiki/Startup-Documentation)
 ## Technologies
 [Technologies](https://github.com/revaturelabs/cms-meta/wiki/Technologies)
-## Test
-[Tests](https://github.com/revaturelabs/cms-meta/wiki/Technologies)
+## Testing Platform
+[Running Test Suites](https://github.com/revaturelabs/cms-meta/wiki/Running-Test-Suites)
