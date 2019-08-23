@@ -41,7 +41,7 @@ Must be logged in to access. Once all of these fields have been filled out, clic
   * All
 
 ## Content Finder
-Once you've applied the appropriate fields, clicking find content should return the repositories specified by your fields.
+Once you've applied the appropriate fields, clicking find content should return the repositories specified by your fields. If a content is flagged, that means it has no associated module tagged with it.
 ### Fields
 * Title
   * The name of a repository
@@ -69,10 +69,7 @@ Modules and Content can be deleted after creation using the trashcan icons next 
 * Navigate to the Module Index page using the navigation bar.
   * Select the trashcan icon on the far right side of the displayed modules.
   * Confirm deletion on Toaster pop-ups which will appear once trashcan icon has been clicked. For more information see the [ngx-toastr README](https://github.com/scttcper/ngx-toastr/blob/master/README.md)
-* Navigate to the Content Finder Page
-  * Search for content with a module(s) [see [Content Finder](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-finder) for more details]
-  * Select the trashcan icon of an associated module on the right side of the displayed content
-  * Confirm deletion on Toaster pop-ups which will appear once trashcan icon has been clicked. For more information see the [ngx-toastr README](https://github.com/scttcper/ngx-toastr/blob/master/README.md)
+  * Note: this does not delete any content associated with the deleted module.
 ### Content Deletion
 * Navigate to the Module Finder Page
   * Select a module from the list of those available and displayed
