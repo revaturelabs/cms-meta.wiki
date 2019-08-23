@@ -9,11 +9,15 @@ The following includes documentation regarding running test suites and debugging
 
 ## Unit tests
 
-Unit tests provide 
+Unit tests validate the functionality of methods/functions without dependencies or manipulating data from the database. Additionally unit tests will verify the structure of web page elements.
 
 ### Front-End Layer
 
 Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+
+### Back-End Layer
+
+Back-End tests utilize TestNg. For more information regarding TestNg see [the documentation.](https://testng.org/doc/).
 
 ## E2E
 
