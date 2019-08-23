@@ -68,6 +68,7 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 ### Setup Content Service Environment Variables
 Add the following to the environment variables tab:
 * **DB_URL** - Url connection to the database
+**[See here for how to format your database URL](https://www.ibm.com/support/knowledgecenter/en/SSEP7J_10.1.1/com.ibm.swg.ba.cognos.vvm_ag_guide.10.1.1.doc/c_ag_samjdcurlform.html)
 * **DB_USER** - Username for the database
 * **DB_PASS** - Password for the database
 * **EUREKA_URL** - Url to the discovery service
