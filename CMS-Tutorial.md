@@ -47,6 +47,7 @@ Once you've applied the appropriate fields, clicking find content should return 
   * The name of a repository
 * Radio Buttons:
   * Look for repositories that specifically contain
+   * Flag
    * Code
    * Document
    * Powerpoint
@@ -60,7 +61,7 @@ Must be logged in to access. Clicking on the create module button will create th
   * The name of the subject you wish to create.
 
 ## Module Index
-This page shows an index of all the modules within CMS. Clicking on a module shows all the repositories associated with the module.
+This page shows an index of all the modules within CMS. Clicking on a module shows all the repositories associated with the module. If the module has no content associated with it, a red flag will be displayed.
 
 ## Deletion
 Modules and Content can be deleted after creation using the trashcan icons next to the module or content.
