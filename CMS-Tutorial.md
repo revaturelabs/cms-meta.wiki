@@ -71,14 +71,11 @@ Modules and Content can be deleted after creation using the trashcan icons next 
   * Confirm deletion on Toaster pop-ups which will appear once trashcan icon has been clicked. For more information see the [ngx-toastr README](https://github.com/scttcper/ngx-toastr/blob/master/README.md)
   * Note: this does not delete any content associated with the deleted module.
 ### Content Deletion
-* Navigate to the Module Finder Page
-  * Select a module from the list of those available and displayed
-  * Select the trashcan icon on the far right side of the displayed content within an expanded module
-  * Confirm deletion on Toaster pop-ups which will appear once trashcan icon has been clicked. For more information see the [ngx-toastr README](https://github.com/scttcper/ngx-toastr/blob/master/README.md)
 * Navigate to the Content Finder Page
   * Search for content with a module(s) [see [Content Finder](https://github.com/revaturelabs/cms-meta/wiki/CMS-Tutorial#content-finder) for more details]
   * Select the trashcan icon on the left side of the displayed content
   * Confirm deletion on Toaster pop-ups which will appear once trashcan icon has been clicked. For more information see the [ngx-toastr README](https://github.com/scttcper/ngx-toastr/blob/master/README.md)
+* Note: One cannot delete a content from the Module Index page, only delete the link from the module.
 
 ## Reports
 This purpose of this page is to show stats about the content that currently exists and is tracked by CMS. This page also  answers the following questions: 
