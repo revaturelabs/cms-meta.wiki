@@ -39,10 +39,28 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
      so a new branch must be created to interact with existing code.
 
      There should be one shared branch per feature.  
+
+##Set up work-space for VS Code
+   1. In VS Code, install the Spring Boot Extension Pack extension.
+   2. Run all of the services from the dashboard in the bottom left.
+   3. Shut down any services that stayed up and running.
+   4. Go to the launch.json file that was generated.
+   5. Add '"env":{
+       "spring_profiles_active":"local"
+       }' to all of the services.
+   5a. Change "local" to "test" for the content service.
+   6. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service.
+
+##Set up work-space for Eclipse
+   1. In Eclipse, install the Spring extension.
+   2. Right click each service and click 'Run as'.
+   3. Change the environment variables to have "spring_profiles_active" be set to "local".
+   3a. Change "local" to "test" for the content service.
+   4. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service.
     
 ## Set up work-space for STS
    
-   1. In STS, got to file -> open projects from the file system
+   1. In STS, go to file -> open projects from the file system
    2. Import all projects from cms-meta
 
 ### Eureka Default Zone
