@@ -45,9 +45,9 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
    2. Run all of the services from the dashboard in the bottom left.
    3. Shut down any services that stayed up and running.
    4. Go to the launch.json file that was generated.
-   5. Add '"env":{
+   5. Add `"env":{
        "spring_profiles_active":"local"
-       }' to all of the services.
+       }` to all of the services.
    5a. Change "local" to "test" for the content service.
    6. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service.
 
