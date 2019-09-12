@@ -46,7 +46,7 @@ You do not need to do the steps for each of these sections. The following instru
 ## Set up work-space for VS Code
    1. In VS Code, install the Spring Boot Extension Pack extension.
    2. Run all of the services from the dashboard in the bottom left.
-   2a. They will not all succeed. This is fine.
+      2a. They will not all succeed. This is fine.
    3. Shut down any services that stayed up and running.
    4. Go to the launch.json file that was generated.
    5. Add `"env":{
@@ -62,8 +62,8 @@ You do not need to do the steps for each of these sections. The following instru
    2. Right click each service and click 'Run as'.
    2a. If you can't find it, go to Window -> Show View -> Other ... -> search for 'Boot'.
    3. Change the environment variables to have "spring_profiles_active" be set to "local".
-   3a. Change "local" to "test" for the content service.
-   3b. Right click on project -> open Configuration -> Environment tab -> New... button
+      3a. Change "local" to "test" for the content service.
+      3b. Right click on project -> open Configuration -> Environment tab -> New... button
    4. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
     
 ## Set up work-space for STS
