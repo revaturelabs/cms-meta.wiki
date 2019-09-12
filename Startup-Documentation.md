@@ -46,6 +46,7 @@ You do not need to do the steps for each of these sections. The following instru
 ## Set up work-space for VS Code
    1. In VS Code, install the Spring Boot Extension Pack extension.
    2. Run all of the services from the dashboard in the bottom left.
+
       2a. They will not all succeed. This is fine.
    3. Shut down any services that stayed up and running.
    4. Go to the launch.json file that was generated.
@@ -60,6 +61,7 @@ You do not need to do the steps for each of these sections. The following instru
 ## Set up work-space for Eclipse
    1. In Eclipse, install the Spring extension.
    2. Right click each service and click 'Run as'.
+
    2a. If you can't find it, go to Window -> Show View -> Other ... -> search for 'Boot'.
    3. Change the environment variables to have "spring_profiles_active" be set to "local".
       3a. Change "local" to "test" for the content service.
