@@ -1,15 +1,33 @@
 ## The following will walk you through how to get started with development on this application
 
-## **Environment** 
+##### Table of Contents
+<!-- TOC depthFrom:2 -->
+- [0. Environment](#0-environment)
+- [1. Clone git repo](#1-clone-git-repo)
+- [2. Generate Local Database](#2-generate-local-database)
+- [3. Setup Workspace](#3-setup-workspace)
+    - [3.1. Setup VS Code](#31-setup-vs-code)
+    - [3.2. Setup Eclipse](#32-setup-eclipse)
+- [3. Usage](#3-usage)
+    - [3.1. Insert TOC](#31-insert-toc)
+    - [3.2. Insert Header Number Sections](#32-insert-header-number-sections)
+- [4. Configuration](#4-configuration)
+    - [4.1. Default Settings](#41-default-settings)
+    - [4.2. Unique Settings](#42-unique-settings)
+- [5. Contributors](#5-contributors)
+- [6. What's New?](#6-whats-new)
+- [7. Question](#7-question)
+- [8. License](#8-license)
+- [9. Links](#9-links)
+
+<!-- /TOC -->
+ 
+## 0. Environment
 Please have the following downloaded and installed before continuing:
 - Java 8, Maven, STS (Or Eclipse but will require additional instructions), Angular CLI, npm, Git, SQL Developer, and RDS
 
-## Generate a Local Database
-https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-content/scripts/CMSForceSQL.sql
-
-## Clone the project repositories to your local machine:
-
-  1. Open Git-Bash or similar console
+## 1. Clone git repo
+ 1. Open Git-Bash or similar console
   2. CD into the location you want to set up the project
   3. Install meta (this allows you to run git commands across multiple repositories):
 
@@ -40,7 +58,16 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 
      There should be one shared branch per feature.  
 
+## 2. Generate Local Database
+# TODO: Docker instructions go here
+https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-content/scripts/CMSForceSQL.sql
+
+## Clone the project repositories to your local machine:
+
+ 
+
 ## Note
+Almost everything that follows is from the previous batch. - H.
 You do not need to do the steps for each of these sections. The following instructions are for setting up your *preferred* workspace.
 
 ## Set up work-space for VS Code
