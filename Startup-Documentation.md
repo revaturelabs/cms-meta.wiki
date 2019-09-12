@@ -40,6 +40,9 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 
      There should be one shared branch per feature.  
 
+## Note
+You do not need to do the steps for each of these sections. The following instructions are for setting up your *preferred* workspace.
+
 ## Set up work-space for VS Code
    1. In VS Code, install the Spring Boot Extension Pack extension.
    2. Run all of the services from the dashboard in the bottom left.
@@ -52,7 +55,7 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
 
       5a. Change "local" to "test" for the content service.
 
-   6. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service.
+   6. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
 
 ## Set up work-space for Eclipse
    1. In Eclipse, install the Spring extension.
@@ -61,12 +64,15 @@ https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-conte
    3. Change the environment variables to have "spring_profiles_active" be set to "local".
    3a. Change "local" to "test" for the content service.
    3b. Right click on project -> open Configuration -> Environment tab -> New... button
-   4. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service.
+   4. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
     
 ## Set up work-space for STS
    
    1. In STS, go to file -> open projects from the file system
    2. Import all projects from cms-meta
+
+## Note
+Only run the projects through one IDE.
 
 ### Eureka Default Zone
 * Discovery service
