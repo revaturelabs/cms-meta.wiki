@@ -1,14 +1,14 @@
 ## The following will walk you through how to get started with development on this application
 
-##### Table of Contents
+#### Table of Contents
 <!-- TOC depthFrom:2 -->
 - [0. Environment](#0-environment)
 - [1. Clone git repo](#1-clone-git-repo)
 - [2. Install Docker](#2-install-docker)
 - [3. Generate Local Database](#3-generate-local-database)
-- [4. Setup Workspace](#3-setup-workspace)
-    - [3.1. Setup VS Code](#31-setup-vs-code)
-    - [3.2. Setup Eclipse](#32-setup-eclipse)
+- [4. Setup Workspace](#4-setup-workspace)
+    - [4.1. Setup VS Code](#41-setup-vs-code)
+    - [4.2. Setup Eclipse](#42-setup-eclipse)
 - [3. Usage](#3-usage)
     - [3.1. Insert TOC](#31-insert-toc)
     - [3.2. Insert Header Number Sections](#32-insert-header-number-sections)
@@ -23,11 +23,11 @@
 
 <!-- /TOC -->
  
-## 0. Environment
+# 0. Environment
 Please have the following downloaded and installed before continuing:
 - Java 8, Maven, STS (Or Eclipse but will require additional instructions), Angular CLI, npm, Git, SQL Developer, and RDS
 
-## 1. Clone git repo
+# 1. Clone git repo
  1. Open Git-Bash or similar console
   2. CD into the location you want to set up the project
   3. Install meta (this allows you to run git commands across multiple repositories):
@@ -63,33 +63,87 @@ Please have the following downloaded and installed before continuing:
 
      There should be one shared branch per feature.  
 
-## 2. Install Docker
-# TODO: Docker instructions go here
-https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-content/scripts/CMSForceSQL.sql
-1. Install Docker
-2. Navigate to the right place
+# 2. Install Docker
 
-## 3. Generate Local Database
-3. Run the Docker file
-4. ???????
-5. Profit
+1. Windows 10
+
+  1a. Windows 10 Home
+
+  * Here's the [link for Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/ "Docker Toolbox").
+
+  1b. Windows 10 Pro
+
+  * Go to the [Docker homepage](https://hub.docker.com/?overlay=onboarding "Docker Desktop")
+
+  * Install and enjoy!
+
+2. Linux (all flavors)
+
+    * Here's the [guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/ "Docker for Ubuntu guide") for Ubuntu/Debian.
+
+    * Here are the [downloads](https://docs.docker.com/v17.12/install/#cloud "as of September 2019")
+
+3. macOS
+
+    3a. Use the same link for Windows 10 Pro. Nobody in our batch had a Mac.
 
 
-## Clone the project repositories to your local machine:
+# 3. Generate Local Database
 
- 
+0. Note: you can replace `postdb` with whatever you want to call your database image.
 
-## Note
-Almost everything that follows is from the previous batch. - H.
-You do not need to do the steps for each of these sections. The following instructions are for setting up your *preferred* workspace.
+1. Navigate to the CMSforce root folder. Ensure that there is a `scripts` folder.
 
-## Set up work-space for VS Code
+2. Build the image
+
+``` 
+docker build -t postdb scripts
+```
+
+3. Run the Docker image
+
+``` 
+docker run -p 5432:5432 postdb
+```
+
+X. Some additional commands
+
+* List all docker containers
+
+``` 
+docker container ls
+```
+
+* Stop Docker container `assigned_name`
+  Docker assigns a name to each running instance.
+
+``` 
+docker container stop assigned_name
+```
+
+* Delete Docker image `postdb`
+
+``` 
+docker container rm postdb
+```
+
+
+# 4. Setup Workspace
+
+You do not need to do the steps for each of these sections. The following instructions are for setting up your *preferred* workspace. But as you implement features that require going through the full stack, it might be a good idea to set up both Eclipse and VS Code.
+
+## 4.1. Setup VS Code
+
    1. In VS Code, install the Spring Boot Extension Pack extension.
+
    2. Run all of the services from the dashboard in the bottom left.
 
       2a. They will not all succeed. This is fine.
+
    3. Shut down any services that stayed up and running.
+
    4. Go to the launch.json file that was generated.
+
    5. Add `"env":{
        "spring_profiles_active":"local"
        }` to all of the services.
@@ -98,19 +152,26 @@ You do not need to do the steps for each of these sections. The following instru
 
    6. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
 
-## Set up work-space for Eclipse
+## 4.2. Set up Eclipse
+
    1. In Eclipse, install the Spring extension.
+
    2. Right click each service and click 'Run as'.
 
    2a. If you can't find it, go to Window -> Show View -> Other ... -> search for 'Boot'.
+
    3. Change the environment variables to have "spring_profiles_active" be set to "local".
+
       3a. Change "local" to "test" for the content service.
+
       3b. Right click on project -> open Configuration -> Environment tab -> New... button
+
    4. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
     
 ## Set up work-space for STS
    
    1. In STS, go to file -> open projects from the file system
+
    2. Import all projects from cms-meta
 
 ## Note
