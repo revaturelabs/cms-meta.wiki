@@ -72,7 +72,7 @@ You do not need to do the steps for each of these sections. The following instru
    2. Import all projects from cms-meta
 
 ## Note
-Only run the projects through one IDE.
+Only run the following projects through one IDE.
 
 ### Eureka Default Zone
 * Discovery service
@@ -118,8 +118,8 @@ Add the following to the environment variables tab:
    2. Run Eureka Discovery Service
    3. Run Config Server
    4. Run Zuul Gateway Service
-   5. Run Content Service
-   6. Run Authentication-Service
+   5. Run Content Service (again, may go by CMSforce in your IDE)
+   6. Run Authentication-Service (batches are not currently (Sep 2019) responsible for Authentication)
 
 ## Run the Angular front end
   1. In a command line, navigate to the frontend directory of cms-meta
