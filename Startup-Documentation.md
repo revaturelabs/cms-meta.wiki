@@ -4,8 +4,9 @@
 <!-- TOC depthFrom:2 -->
 - [0. Environment](#0-environment)
 - [1. Clone git repo](#1-clone-git-repo)
-- [2. Generate Local Database](#2-generate-local-database)
-- [3. Setup Workspace](#3-setup-workspace)
+- [2. Install Docker](#2-install-docker)
+- [3. Generate Local Database](#3-generate-local-database)
+- [4. Setup Workspace](#3-setup-workspace)
     - [3.1. Setup VS Code](#31-setup-vs-code)
     - [3.2. Setup Eclipse](#32-setup-eclipse)
 - [3. Usage](#3-usage)
@@ -39,7 +40,7 @@ Please have the following downloaded and installed before continuing:
   6. Initialize your new repository as a meta repo: 
 
      `meta init`
-  7. Clone the meta-repository
+  7. Clone the meta-repository and `cd` into it
 
      `meta git clone https://github.com/revaturelabs/cms-meta.git`
      
@@ -48,6 +49,10 @@ Please have the following downloaded and installed before continuing:
   8. Checkout each repository to dev (except cms-config): 
 
      `meta git checkout dev`
+
+       8a. Wait, what do you mean by 'each repository'?
+
+     [meta git](https://github.com/mateodelnorte/meta "meta project GitHub") is a project for managing multi-project systems and repositories. CMS is a multi-repository project. Hence, the usage of meta.
 
   9. Create a new branch for each repository:
 
@@ -58,9 +63,17 @@ Please have the following downloaded and installed before continuing:
 
      There should be one shared branch per feature.  
 
-## 2. Generate Local Database
+## 2. Install Docker
 # TODO: Docker instructions go here
 https://github.com/revaturelabs/cms-content-service/blob/filter-unapproved-content/scripts/CMSForceSQL.sql
+1. Install Docker
+2. Navigate to the right place
+
+## 3. Generate Local Database
+3. Run the Docker file
+4. ???????
+5. Profit
+
 
 ## Clone the project repositories to your local machine:
 
