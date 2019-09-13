@@ -9,9 +9,12 @@
 - [4. Setup Workspace](#4-setup-workspace)
     - [4.1. Setup VS Code](#41-setup-vs-code)
     - [4.2. Setup Eclipse](#42-setup-eclipse)
-- [3. Usage](#3-usage)
-    - [3.1. Insert TOC](#31-insert-toc)
-    - [3.2. Insert Header Number Sections](#32-insert-header-number-sections)
+- [5. Run Server](#5-run-server)
+    - [5.1. Eureka](#31-insert-toc)
+    - [5.2. Insert Header Number Sections](#32-insert-header-number-sections)
+    - [5.3. Insert TOC](#31-insert-toc)
+    - [5.4. Insert Header Number Sections](#32-insert-header-number-sections)
+
 - [4. Configuration](#4-configuration)
     - [4.1. Default Settings](#41-default-settings)
     - [4.2. Unique Settings](#42-unique-settings)
@@ -25,7 +28,7 @@
  
 # 0. Environment
 Please have the following downloaded and installed before continuing:
-- Java 8, Maven, STS (Or Eclipse but will require additional instructions), Angular CLI, npm, Git, SQL Developer, and RDS
+- Java 8, Maven, Eclipse (or STS, which will require installation, but should be more intuitive), Angular CLI, npm, Git, SQL Developer, and RDS
 
 # 1. Clone git repo
 1. Open Git-Bash or similar console
@@ -93,24 +96,23 @@ Please have the following downloaded and installed before continuing:
 
 
 # 3. Generate Local Database
+ 0. Note: you can replace `postdb` with whatever you want to call your database image.
 
-0. Note: you can replace `postdb` with whatever you want to call your database image.
+ 1. Navigate to the CMSforce root folder. Ensure that there is a `scripts` folder.
 
-1. Navigate to the CMSforce root folder. Ensure that there is a `scripts` folder.
-
-2. Build the image
+ 2. Build the image
 
 ``` 
 docker build -t postdb scripts
 ```
 
-3. Run the Docker image
+ 3. Run the Docker image
 
 ``` 
 docker run -p 5432:5432 postdb
 ```
 
-X. Some additional commands
+ X. Some additional commands
 
 * List all docker containers
 
@@ -137,7 +139,6 @@ docker container rm postdb
 You do not need to do the steps for each of these sections. The following instructions are for setting up your *preferred* workspace. But as you implement features that require going through the full stack, it might be a good idea to set up both Eclipse and VS Code.
 
 ## 4.1. Setup VS Code
-
    1. In VS Code, install the Spring Boot Extension Pack extension.
 
    2. Run all of the services from the dashboard in the bottom left.
@@ -151,18 +152,16 @@ You do not need to do the steps for each of these sections. The following instru
    5. Add `"env":{
        "spring_profiles_active":"local"
        }` to all of the services.
-
       5a. Change "local" to "test" for the content service.
 
    6. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
 
 ## 4.2. Set up Eclipse
-
    1. In Eclipse, install the Spring extension.
 
    2. Right click each service and click 'Run as'.
 
-   2a. If you can't find it, go to Window -> Show View -> Other ... -> search for 'Boot'.
+      2a. If you can't find it, go to Window -> Show View -> Other ... -> search for 'Boot'.
 
    3. Change the environment variables to have "spring_profiles_active" be set to "local".
 
@@ -172,31 +171,32 @@ You do not need to do the steps for each of these sections. The following instru
 
    4. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
     
-## Set up work-space for STS
-   
-   1. In STS, go to file -> open projects from the file system
+## 4.3 Set up STS
+  1. In STS, go to File -> Open Projects from the file system
 
    2. Import all projects from cms-meta
 
 ## Note
 Only run the following projects through one IDE.
 
-### Eureka Default Zone
+# 5. Run Servers
+TL:DR: Eureka -> Config -> Zuul -> Content
+## 5.1 Eureka Default Zone
 * Discovery service
 * Right-click on the service, run as configurations, make sure that it is showing the correct service, navigate to the environment variables tab
 * Add **spring_profiles_active** as the name and **local** as the value
 
-### Config Server
+## 5.2 Config Server
 * Centralized configuration
 * Navigate to the environment variables tab
 * Add **spring_profiles_active** - local
 
-### Zuul Default Zone
+## 5.3 Zuul Default Zone
 * You'll want to set your Zuul's defautZone to wherever you are hosting your Eureka(discovery) server.
 * Navigate to the environment variables tab
 * Add **spring_profiles_active** - local
 
-### Application Server (CMSForce)
+## 5.4 Application Server (CMSForce)
 * Content service
 * Navigate to the environment variables tab
 * Add **spring_profiles_active** - local
