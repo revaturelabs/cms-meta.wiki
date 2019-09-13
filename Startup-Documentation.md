@@ -28,33 +28,38 @@ Please have the following downloaded and installed before continuing:
 - Java 8, Maven, STS (Or Eclipse but will require additional instructions), Angular CLI, npm, Git, SQL Developer, and RDS
 
 # 1. Clone git repo
- 1. Open Git-Bash or similar console
-  2. CD into the location you want to set up the project
-  3. Install meta (this allows you to run git commands across multiple repositories):
+1. Open Git-Bash or similar console
+
+2. CD into the location you want to set up the project
+
+3. Install meta (this allows you to run git commands across multiple repositories):
 
      `npm i -g meta`
-  4. Create a new directory for your meta-project `mkdir [folder name]`
-  5. Initialize a new git repository in your new dir: 
+
+4. Create a new directory for your meta-project `mkdir [folder name]`
+
+5. Initialize a new git repository in your new dir: 
 
      `cd [folder name]` && `git init` 
-  6. Initialize your new repository as a meta repo: 
+6. Initialize your new repository as a meta repo: 
 
      `meta init`
-  7. Clone the meta-repository and `cd` into it
+
+7. Clone the meta-repository and `cd` into it
 
      `meta git clone https://github.com/revaturelabs/cms-meta.git`
      
      `cd cms-meta`
   
-  8. Checkout each repository to dev (except cms-config): 
+8. Checkout each repository to dev (except cms-config): 
 
      `meta git checkout dev`
 
-       8a. Wait, what do you mean by 'each repository'?
+    8a. Wait, what do you mean by 'each repository'?
 
-     [meta git](https://github.com/mateodelnorte/meta "meta project GitHub") is a project for managing multi-project systems and repositories. CMS is a multi-repository project. Hence, the usage of meta.
+      [meta git](https://github.com/mateodelnorte/meta "meta project GitHub") is a project for managing multi-project systems and repositories. CMS is a multi-repository project. Hence, the usage of meta.
 
-  9. Create a new branch for each repository:
+9. Create a new branch for each repository:
 
      in each repository (except cms-config): `git checkout -b [name-of-new-branch]`
 
@@ -65,7 +70,7 @@ Please have the following downloaded and installed before continuing:
 
 # 2. Install Docker
 
-1. Windows 10
+### 1. Windows 10
 
   1a. Windows 10 Home
 
@@ -77,15 +82,14 @@ Please have the following downloaded and installed before continuing:
 
   * Install and enjoy!
 
-2. Linux (all flavors)
+### 2. Linux (all flavors)
 
-    * Here's the [guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/ "Docker for Ubuntu guide") for Ubuntu/Debian.
+  * Here's the [guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/ "Docker for Ubuntu guide") for Ubuntu/Debian.
 
-    * Here are the [downloads](https://docs.docker.com/v17.12/install/#cloud "as of September 2019")
+  * Here are the [downloads](https://docs.docker.com/v17.12/install/#cloud "as of September 2019")
 
-3. macOS
-
-    3a. Use the same link for Windows 10 Pro. Nobody in our batch had a Mac.
+### 3. macOS
+  * Use the same link for Windows 10 Pro. Nobody in our batch had a Mac.
 
 
 # 3. Generate Local Database
