@@ -156,7 +156,7 @@ You do not need to do the steps for each of these sections. The following instru
 
    6. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
 
-## 4.2. Set up Eclipse
+## 4.2. Setup Eclipse
    1. In Eclipse, install the Spring extension.
 
    2. Right click each service and click 'Run as'.
