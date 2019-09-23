@@ -28,7 +28,7 @@
  
 # 0. Environment
 Please have the following downloaded and installed before continuing:
-- Java 8, Maven, Eclipse (or STS, which will require installation, but should be more intuitive), Angular CLI, npm, Git, SQL Developer, and RDS
+- Java EE 8, Maven, Eclipse (or STS, which will require installation, but should be more intuitive), Angular CLI, npm, Git, SQL Developer, and RDS
 
 # 1. Clone git repo
 1. Open Git-Bash or similar console
@@ -152,7 +152,29 @@ You do not need to do the steps for each of these sections. The following instru
    5. Add `"env":{
        "spring_profiles_active":"local"
        }` to all of the services.
+
       5a. Change "local" to "test" for the content service.
+
+      5b. If you're still encountering any issues, add the following to launch.json:
+      
+      ```
+      {
+           "type": "java",
+           "name": "Spring Boot-CMSforceApplication<CMSforce>",
+           "request": "launch",
+           "cwd": "${workspaceFolder}/content-service",
+           "console": "internalConsole",
+           "mainClass": "com.revature.cmsforce.CMSforceApplication",
+           "projectName": "CMSforce",
+           "args": "",
+           "env":{
+               "spring_profiles_active":"local",
+               "DB_URL": "jdbc:postgresql://localhost:5432/projectthree",
+               "DB_USER": "projectthree",
+               "DB_PASS": "password"
+           }
+       }
+       ```
 
    6. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
 
