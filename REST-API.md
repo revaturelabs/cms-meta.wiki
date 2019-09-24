@@ -53,32 +53,12 @@ Create a new Content Object
 
 **URL Params** : None
 
-**Data Params**
-
-```json
-{
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Data Params** Content Object to be created
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Content** : Content object created
 
 ***
 
@@ -92,54 +72,12 @@ Create new Links Connecting a given Content to Modules
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "content": {
-            "id": "[integer]"
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Data Params** : Array of Link objects
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Content** : Array of Link objects
 
 ***
 
@@ -158,21 +96,7 @@ Get all Content from the database
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : Array of content objects
 
 ***
 
@@ -191,18 +115,7 @@ Get a specific Content from the database
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Content** : A content object
 
 ***
 
@@ -221,37 +134,13 @@ Get all Links that contain a specific Content
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Content** : Array of Link objects
 
 ***
 
 # 5. Get Content By Search Results
 
-Get a specific Content from the database
+Get a set of content based on a given set of query parameters. If a parameter is set to empty string, it is not used in the search.
 
 **URL** : `/content?title={title}&format={format}&modules={moduleIds}`
 
@@ -268,27 +157,13 @@ Get a specific Content from the database
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : Array of Content objects
 
 ***
 
 # 6. Update Content
 
-Update and existing Content Object
+Update and existing Content Object.
 
 **URL** : `/content/{id}`
 
@@ -296,72 +171,29 @@ Update and existing Content Object
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params**
-
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Data Params** A Content object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Content** : A Content object
 
 # 7. Update Content Links
 
-Get all Links that contain a specific Content
+Update a set of Links that contain a specific Content
 
 **URL** : `/content/{id}/links`
 
-**Method** : `GET`
+**Method** : `POST`
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : None
+**Data Params** : Array of link objects
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Content** : Array of link objects
 
 ***
 
@@ -380,6 +212,7 @@ Delete a Specific Content
 ## Success Response
 
 **Code** : `200 OK`<br/>
+**Content** : None
 
 ***
 
@@ -393,536 +226,251 @@ Create a Link
 
 **URL Params** : None
 
-**Data Params**
-```json
-{
-    "content": {
-        "id": "[integer id of content]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    },
-    "module": {
-        "id": "[integer id of module]",
-        "subject": "[String]",
-        "created": "[long]",
-        "parents": ["<Module Objects>"]
-    },
-    "affiliation": "[String]"
-}
-```
+**Data Params** : A link object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : A link object
 
 ***
 
 # 10. Get All Links
 
-Create a new Content Object
+Get all links.
 
 **URL** : `/content`
 
-**Method** : `POST`
+**Method** : `GET`
 
 **URL Params** : None
 
-**Data Params**
-
-```json
-{
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Content** : Array of link objects
 
 ***
 
 # 11. Get Link By Id
 
-Create new Links Connecting a given Content to Modules
+Get a specific link by id.
 
-**URL** : `/content/{id}/links`
+**URL** : `/link/{id}`
 
-**Method** : `POST`
+**Method** : `GET`
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "content": {
-            "id": "[integer]"
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Content** : A link object
 
 ***
 
 # 12. Get Links By Content Search Results
 
-Get all Content from the database
+Get a set of links based on a given set of query parameters filtering out content. If a parameter is set to empty string, it is not used in the search.
 
-**URL** : `/content`
+**URL** : `/links?title={title}&format={format}&modules={moduleIds}`
 
 **Method** : `GET`
 
-**URL Params** : None
+**URL Params** : 
+
+`{title} = [String]`<br/>
+`{format} = [String]`<br/>
+`{moduleIds} = [String of comma separated integers]` (example: "1,2,3,4")
 
 **Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : Array of link objects
 
 ***
 
 # 13. Update Link
 
-Get a specific Content from the database
+Update a link.
 
-**URL** : `/content/{id}`
+**URL** : `/links/{id}`
 
-**Method** : `GET`
+**Method** : `PUT`
 
-**URL Params** : `{id} = [integer]`
+**URL Params** : `{id} = [integer]
 
-**Data Params** : None
+**Data Params** : A link object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Content** : A link object
 
 ***
 
 # 14. Delete Link
 
-Get all Links that contain a specific Content
+Delete a specific link.
 
-**URL** : `/content/{id}/links`
+**URL** : `/links/{id}`
 
-**Method** : `GET`
+**Method** : `DELETE`
 
-**URL Params** : `{id} = [integer]`
+**URL Params** : {id} = [integer]
 
 **Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Content** : None
 
 ***
 
 # 15. Get Log
 
-Get a specific Content from the database
+Get a log
 
-**URL** : `/content?title={title}&format={format}&modules={moduleIds}`
+**URL** : `/log`
 
 **Method** : `GET`
 
-**URL Params** : 
-
-`{title} = [String]`<br/>
-`{format} = [String]`<br/>
-`{moduleIds} = [String of comma separated integers]` (example: "1,2,3,4")
+**URL Params** : None
 
 **Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : The Log
 
 ***
 
 # 16. Get Metrics
 
-Update and existing Content Object
+Get metrics of the modules and content in the database.
 
-**URL** : `/content/{id}`
+**URL** : `/metrics/{timeframe}`
 
-**Method** : `PUT`
+**Method** : `POST`
 
-**URL Params** : `{id} = [integer]`
+**URL Params** : {timeframe} = [long]
 
-**Data Params**
-
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Data Params** : Map<String, Object> filter
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Content** :  MetricsData Object
 
 ***
 
 # 17. Create Module
 
-Delete a Specific Content
+Create a module.
 
-**URL** : `/content/{id}`
+**URL** : `/modules`
 
-**Method** : `DELETE`
+**Method** : `POST`
 
-**URL Params** : `{id} = [integer]`
+**URL Params** : None
 
-**Data Params** : None
+**Data Params** : A module object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
+**Content** : A module object
 
 ***
 
 # 18. Get All Modules
 
-Create a Link
+Get all of the modules
 
-**URL** : `/links`
+**URL** : `/modules`
 
-**Method** : `POST`
+**Method** : `GET`
 
-**URL Params** : None
+**URL Params** : NONE
 
-**Data Params**
-```json
-{
-    "content": {
-        "id": "[integer id of content]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    },
-    "module": {
-        "id": "[integer id of module]",
-        "subject": "[String]",
-        "created": "[long]",
-        "parents": ["<Module Objects>"]
-    },
-    "affiliation": "[String]"
-}
-```
+**Data Params** : NONE
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : Array of module objects
 
 ***
 # 19. Get Module By Id
 
-Create a new Content Object
+Get a module by id.
 
-**URL** : `/content`
+**URL** : `/modules/{id}`
 
-**Method** : `POST`
+**Method** : `GET`
 
-**URL Params** : None
+**URL Params** : `{id} = [integer]`
 
-**Data Params**
-
-```json
-{
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Content** : Array of module objects
 
 ***
 
 # 20. Get All Root Modules
 
-Create new Links Connecting a given Content to Modules
+Get all modules without any parents.
 
-**URL** : `/content/{id}/links`
+**URL** : `/modules/roots`
 
-**Method** : `POST`
+**Method** : `GET`
 
-**URL Params** : `{id} = [integer]`
+**URL Params** : None
 
-**Data Params** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "content": {
-            "id": "[integer]"
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Content** : Array of module objects
 
 ***
 
 # 21. Get Children By Module Id
 
-Get all Content from the database
+Get the children of a module.
 
-**URL** : `/content`
+**URL** : `/modules/{id}/children`
 
 **Method** : `GET`
 
-**URL Params** : None
+**URL Params** : `{id} = [integer]`
 
 **Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : Array of module objects
 
 ***
 
 # 22. Get Links By Module Id
 
-Get a specific Content from the database
+Get all links that contain a module
 
-**URL** : `/content/{id}`
+**URL** : `/modules/{id}/links`
 
 **Method** : `GET`
 
@@ -933,26 +481,15 @@ Get a specific Content from the database
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Content** : Array of link objects
 
 ***
 
 # 23. Get ReqLinks By Module Id]
 
-Get all Links that contain a specific Content
+Get all reqLinks that contain a module.
 
-**URL** : `/content/{id}/links`
+**URL** : `/modules/{id}/req-links`
 
 **Method** : `GET`
 
@@ -963,389 +500,112 @@ Get all Links that contain a specific Content
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
+**Content** : Array of reqLink objects
 
 ***
 
 # 24. Update Module
 
-Get a specific Content from the database
+Update a module.
 
-**URL** : `/content?title={title}&format={format}&modules={moduleIds}`
+**URL** : `/modules/{id}`
 
-**Method** : `GET`
+**Method** : `PUT`
 
-**URL Params** : 
+**URL Params** : `{id} = [integer]`
 
-`{title} = [String]`<br/>
-`{format} = [String]`<br/>
-`{moduleIds} = [String of comma separated integers]` (example: "1,2,3,4")
-
-**Data Params** : None
+**Data Params** : A module object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : A module object
 
 ***
 
 # 25. Delete Module
 
-Update and existing Content Object
+Delete a module. No type means delete the module and nothing else. Type = all --> delete the module and any content that has an association with it. Type = unique --> delete the module and any content that has an association with it and no other module.
 
-**URL** : `/content/{id}`
+**URL** : `/modules/{id}?type={type}`
 
-**Method** : `PUT`
+**Method** : `DELETE`
 
-**URL Params** : `{id} = [integer]`
+**URL Params** : 
 
-**Data Params**
+Required : `{id} = [integer]`<br/>
+Optional : `{type} = "all" or "unique"`
 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Content** : None
 
 ***
 
 # 26. Create ReqLink
 
-Delete a Specific Content
+Create a reqLink.
 
-**URL** : `/content/{id}`
+**URL** : `/req-links`
 
-**Method** : `DELETE`
+**Method** : `POST`
 
-**URL Params** : `{id} = [integer]`
+**URL Params** : None
 
-**Data Params** : None
+**Data Params** : A reqLink object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
+**Content** : A reqLink object
 
 ***
 
 # 27. Get All ReqLinks
 
-Create a Link
+Get all the reqLinks
 
-**URL** : `/links`
+**URL** : `/req-links`
 
-**Method** : `POST`
+**Method** : `GET`
 
 **URL Params** : None
 
-**Data Params**
-```json
-{
-    "content": {
-        "id": "[integer id of content]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    },
-    "module": {
-        "id": "[integer id of module]",
-        "subject": "[String]",
-        "created": "[long]",
-        "parents": ["<Module Objects>"]
-    },
-    "affiliation": "[String]"
-}
-```
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : Array of reqLinks
 
 ***
 # 28. Get ReqLink By Id]
 
-Create a new Content Object
+Get a reqLink by id.
 
-**URL** : `/content`
+**URL** : `/req-links/{id}`
 
-**Method** : `POST`
+**Method** : `GET`
 
-**URL Params** : None
+**URL Params** : `{id} = [integer]`
 
-**Data Params**
-
-```json
-{
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
+**Content** : A reqLink object
 
 ***
 
 # 29. Get ReqLinks By Content Search Results
 
-Create new Links Connecting a given Content to Modules
+Get a set of reqLinks based on a given set of query parameters filtering out content. If a parameter is set to empty string, it is not used in the search.
 
-**URL** : `/content/{id}/links`
-
-**Method** : `POST`
-
-**URL Params** : `{id} = [integer]`
-
-**Data Params** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "content": {
-            "id": "[integer]"
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
-
-## 30. Update ReqLink
-
-**Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
-
-***
-
-# 31. Delete ReqLink
-
-Get all Content from the database
-
-**URL** : `/content`
-
-**Method** : `GET`
-
-**URL Params** : None
-
-**Data Params** : None
-
-## Success Response
-
-**Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
-
-***
-
-# 32. Create Request
-
-Get a specific Content from the database
-
-**URL** : `/content/{id}`
-
-**Method** : `GET`
-
-**URL Params** : `{id} = [integer]`
-
-**Data Params** : None
-
-## Success Response
-
-**Code** : `200 OK`<br/>
-**Content** : 
-
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-    "links": ["<Link Objects>"]
-}
-```
-
-***
-
-# 33. Create Request Links
-
-Get all Links that contain a specific Content
-
-**URL** : `/content/{id}/links`
-
-**Method** : `GET`
-
-**URL Params** : `{id} = [integer]`
-
-**Data Params** : None
-
-## Success Response
-
-**Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Link Object)
-```json
-[
-    {
-        "id": "[integer]",
-        "content": {
-            "id": "[integer]",
-            "title": "[String]",
-            "format": "[String]",
-            "description": "[String]",
-            "url": "[String]",
-            "links": ["<Link Objects>"]
-        },
-        "module": {
-            "id": "[integer]",
-            "subject": "[String]",
-            "created": "[long]",
-            "parents": ["<Module Objects>"]
-        },
-        "affiliation": "[String]"
-    }
-]
-```
-
-***
-
-# 34. Get All Requests
-
-Get a specific Content from the database
-
-**URL** : `/content?title={title}&format={format}&modules={moduleIds}`
+**URL** : `/req-links?title={title}&format={format}&modules={moduleIds}`
 
 **Method** : `GET`
 
@@ -1360,69 +620,131 @@ Get a specific Content from the database
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
+**Content** : Array of reqLink objects
 
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+***
+
+## 30. Update ReqLink
+
+Update a reqLink
+
+**URL** : `/req-link/{id}`
+
+**Method** : `PUT`
+
+**URL Params** : `{id} = [integer]`
+
+**Data Params** : A reqLink object
+
+## Success Response
+
+**Code** : `200 OK`<br/>
+**Content** : A reqLink object
+
+***
+
+# 31. Delete ReqLink
+
+Delete a reqLink.
+
+**URL** : `/req-link/{id}`
+
+**Method** : `DELETE`
+
+**URL Params** : `{id} = [integer]`
+
+**Data Params** : None
+
+## Success Response
+
+**Code** : `200 OK`<br/>
+**Content** : None
+
+***
+
+# 32. Create Request
+
+Create a request
+
+**URL** : `/requests`
+
+**Method** : `POST`
+
+**URL Params** : None
+
+**Data Params** : None
+
+## Success Response
+
+**Code** : `200 OK`<br/>
+**Content** : A request object
+
+***
+
+# 33. Create Request Links
+
+Create reqLinks for a request
+
+**URL** : `/requests/{id}/req-links`
+
+**Method** : `POST`
+
+**URL Params** : `{id} = [integer]`
+
+**Data Params** : Array of reqLink objects
+
+## Success Response
+
+**Code** : `200 OK`<br/>
+**Content** : Array of reqLink objects
+
+***
+
+# 34. Get All Requests
+
+Get all the requests
+
+**URL** : `/requests`
+
+**Method** : `GET`
+
+**URL Params** : None
+
+**Data Params** : None
+
+## Success Response
+
+**Code** : `200 OK`<br/>
+**Content** : Array of request objects
 
 ***
 
 # 35. Get Request By Id
 
-Update and existing Content Object
+Get a request by id
 
-**URL** : `/content/{id}`
+**URL** : `/requests/{id}`
 
-**Method** : `PUT`
+**Method** : `GET`
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params**
-
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Content** : A request object
 
 ***
 
 # 36. Get Links By Request Id
 
-Delete a Specific Content
+Get all reqLinks that contain a given request.
 
-**URL** : `/content/{id}`
+**URL** : `/request/{id}/req-links`
 
-**Method** : `DELETE`
+**Method** : `GET`
 
 **URL Params** : `{id} = [integer]`
 
@@ -1431,104 +753,76 @@ Delete a Specific Content
 ## Success Response
 
 **Code** : `200 OK`<br/>
+**Content** : Array of reqLink objects
 
 ***
 
 # 37. Get Requests By Search Results
 
-Create a Link
+Get a set of requests based on a given set of query parameters. If a parameter is set to empty string, it is not used in the search.
 
-**URL** : `/links`
+**URL** : `/requests?title={title}&format={format}&modules={moduleIds}`
 
-**Method** : `POST`
+**Method** : `GET`
 
-**URL Params** : None
+**URL Params** : 
 
-**Data Params**
-```json
-{
-    "content": {
-        "id": "[integer id of content]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    },
-    "module": {
-        "id": "[integer id of module]",
-        "subject": "[String]",
-        "created": "[long]",
-        "parents": ["<Module Objects>"]
-    },
-    "affiliation": "[String]"
-}
-```
+`{title} = [String]`<br/>
+`{format} = [String]`<br/>
+`{moduleIds} = [String of comma separated integers]` (example: "1,2,3,4")
+
+**Data Params** : None
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : Array of request objects
 
 ***
 
 # 38. Update Request
 
-Update and existing Content Object
+Update a request
 
-**URL** : `/content/{id}`
+**URL** : `/requests/{id}`
 
 **Method** : `PUT`
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params**
-
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Data Params** : A request object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : 
-```json
-{
-    "id": "[integer]",
-    "title": "[String]",
-    "format": "[String]",
-    "description": "[String]",
-    "url": "[String]",
-}
-```
+**Content** : A request object
 
 ***
 
 # 39. Update Request Links
 
-Delete a Specific Content
+Update a set of reqLinks that contain a given request.
 
-**URL** : `/content/{id}`
+**URL** : `/requests/{id}/req-links`
+
+**Method** : `PUT`
+
+**URL Params** : `{id} = [integer]`
+
+**Data Params** : Array of reqLink objects
+
+## Success Response
+
+**Code** : `200 OK`<br/>
+**Content** : Array of reqLink objects
+
+***
+
+# 40. Delete Request
+
+Delete a request
+
+**URL** : `/requests/{id}`
 
 **Method** : `DELETE`
 
@@ -1539,57 +833,6 @@ Delete a Specific Content
 ## Success Response
 
 **Code** : `200 OK`<br/>
-
-***
-
-# 40. Delete Request
-
-Create a Link
-
-**URL** : `/links`
-
-**Method** : `POST`
-
-**URL Params** : None
-
-**Data Params**
-```json
-{
-    "content": {
-        "id": "[integer id of content]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    },
-    "module": {
-        "id": "[integer id of module]",
-        "subject": "[String]",
-        "created": "[long]",
-        "parents": ["<Module Objects>"]
-    },
-    "affiliation": "[String]"
-}
-```
-
-## Success Response
-
-**Code** : `200 OK`<br/>
-**Content** : 
-
-(This example is a JSON array with only one Content Object)
-```json
-[
-    {
-        "id": "[positive integer]",
-        "title": "[String]",
-        "format": "[String]",
-        "description": "[String]",
-        "url": "[String]",
-        "links": ["<Link Objects>"]
-    }
-]
-```
+**Content** : None
 
 ***
