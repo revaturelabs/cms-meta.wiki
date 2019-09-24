@@ -45,7 +45,7 @@
 
 # 0. Create Content
 
-Create a new Content Object
+Create a new Content object
 
 **URL** : `/content`
 
@@ -53,18 +53,18 @@ Create a new Content Object
 
 **URL Params** : None
 
-**Data Params** Content Object to be created
+**Data Params** A Content object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Content object created
+**Content** : A Content object
 
 ***
 
 # 1. Create Content Links
 
-Create new Links Connecting a given Content to Modules
+Create new Links Connecting a given Content to Modules.
 
 **URL** : `/content/{id}/links`
 
@@ -83,7 +83,7 @@ Create new Links Connecting a given Content to Modules
 
 # 2. Get All Content
 
-Get all Content from the database
+Get all Content from the database.
 
 **URL** : `/content`
 
@@ -96,13 +96,13 @@ Get all Content from the database
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of content objects
+**Content** : Array of Content objects
 
 ***
 
 # 3. Get Content By Id
 
-Get a specific Content from the database
+Get a specific Content from the database.
 
 **URL** : `/content/{id}`
 
@@ -115,13 +115,13 @@ Get a specific Content from the database
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A content object
+**Content** : A Content object
 
 ***
 
 # 4. Get Links By Content Id
 
-Get all Links that contain a specific Content
+Get all Links that contain a specific Content.
 
 **URL** : `/content/{id}/links`
 
@@ -178,9 +178,11 @@ Update and existing Content Object.
 **Code** : `200 OK`<br/>
 **Content** : A Content object
 
+***
+
 # 7. Update Content Links
 
-Update a set of Links that contain a specific Content
+Update a set of Links that contain a given Content.
 
 **URL** : `/content/{id}/links`
 
@@ -188,18 +190,18 @@ Update a set of Links that contain a specific Content
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : Array of link objects
+**Data Params** : Array of Link objects
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of link objects
+**Content** : Array of Link objects
 
 ***
 
 # 8. Delete Content
 
-Delete a Specific Content
+Delete a specific Content.
 
 **URL** : `/content/{id}`
 
@@ -226,12 +228,12 @@ Create a Link
 
 **URL Params** : None
 
-**Data Params** : A link object
+**Data Params** : A Link object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A link object
+**Content** : A Link object
 
 ***
 
@@ -250,13 +252,13 @@ Get all links.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of link objects
+**Content** : Array of Link objects
 
 ***
 
 # 11. Get Link By Id
 
-Get a specific link by id.
+Get a specific Link by id.
 
 **URL** : `/link/{id}`
 
@@ -269,13 +271,13 @@ Get a specific link by id.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A link object
+**Content** : A Link object
 
 ***
 
 # 12. Get Links By Content Search Results
 
-Get a set of links based on a given set of query parameters filtering out content. If a parameter is set to empty string, it is not used in the search.
+Get a set of Links based on a given set of query parameters filtering out Content. If a parameter is set to empty string, it is not used in the search.
 
 **URL** : `/links?title={title}&format={format}&modules={moduleIds}`
 
@@ -292,13 +294,13 @@ Get a set of links based on a given set of query parameters filtering out conten
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of link objects
+**Content** : Array of Link objects
 
 ***
 
 # 13. Update Link
 
-Update a link.
+Update a Link.
 
 **URL** : `/links/{id}`
 
@@ -306,18 +308,18 @@ Update a link.
 
 **URL Params** : `{id} = [integer]
 
-**Data Params** : A link object
+**Data Params** : A Link object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A link object
+**Content** : A Link object
 
 ***
 
 # 14. Delete Link
 
-Delete a specific link.
+Delete a specific Link.
 
 **URL** : `/links/{id}`
 
@@ -355,7 +357,7 @@ Get a log
 
 # 16. Get Metrics
 
-Get metrics of the modules and content in the database.
+Get metrics of the Modules and content in the database.
 
 **URL** : `/metrics/{timeframe}`
 
@@ -374,7 +376,7 @@ Get metrics of the modules and content in the database.
 
 # 17. Create Module
 
-Create a module.
+Create a Module.
 
 **URL** : `/modules`
 
@@ -382,18 +384,18 @@ Create a module.
 
 **URL Params** : None
 
-**Data Params** : A module object
+**Data Params** : A Module object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A module object
+**Content** : A Module object
 
 ***
 
 # 18. Get All Modules
 
-Get all of the modules
+Get all of the Modules
 
 **URL** : `/modules`
 
@@ -406,12 +408,12 @@ Get all of the modules
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of module objects
+**Content** : Array of Module objects
 
 ***
 # 19. Get Module By Id
 
-Get a module by id.
+Get a Module by id.
 
 **URL** : `/modules/{id}`
 
@@ -424,13 +426,13 @@ Get a module by id.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of module objects
+**Content** : Array of Module objects
 
 ***
 
 # 20. Get All Root Modules
 
-Get all modules without any parents.
+Get all Modules without any parents.
 
 **URL** : `/modules/roots`
 
@@ -443,13 +445,13 @@ Get all modules without any parents.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of module objects
+**Content** : Array of Module objects
 
 ***
 
 # 21. Get Children By Module Id
 
-Get the children of a module.
+Get the children of a Module.
 
 **URL** : `/modules/{id}/children`
 
@@ -462,13 +464,13 @@ Get the children of a module.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of module objects
+**Content** : Array of Module objects
 
 ***
 
 # 22. Get Links By Module Id
 
-Get all links that contain a module
+Get all Links that contain a Module
 
 **URL** : `/modules/{id}/links`
 
@@ -481,13 +483,13 @@ Get all links that contain a module
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of link objects
+**Content** : Array of Link objects
 
 ***
 
 # 23. Get ReqLinks By Module Id]
 
-Get all reqLinks that contain a module.
+Get all ReqLinks that contain a Module.
 
 **URL** : `/modules/{id}/req-links`
 
@@ -500,13 +502,13 @@ Get all reqLinks that contain a module.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of reqLink objects
+**Content** : Array of ReqLink objects
 
 ***
 
 # 24. Update Module
 
-Update a module.
+Update a Module.
 
 **URL** : `/modules/{id}`
 
@@ -514,18 +516,18 @@ Update a module.
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : A module object
+**Data Params** : A Module object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A module object
+**Content** : A Module object
 
 ***
 
 # 25. Delete Module
 
-Delete a module. No type means delete the module and nothing else. Type = all --> delete the module and any content that has an association with it. Type = unique --> delete the module and any content that has an association with it and no other module.
+Delete a Module. No type means delete the Module and nothing else. Type = all --> delete the Module and any Content that has an association with it. Type = unique --> delete the Module and any Content that has an association with it and no other module.
 
 **URL** : `/modules/{id}?type={type}`
 
@@ -547,7 +549,7 @@ Optional : `{type} = "all" or "unique"`
 
 # 26. Create ReqLink
 
-Create a reqLink.
+Create a ReqLink.
 
 **URL** : `/req-links`
 
@@ -555,18 +557,18 @@ Create a reqLink.
 
 **URL Params** : None
 
-**Data Params** : A reqLink object
+**Data Params** : A ReqLink object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A reqLink object
+**Content** : A ReqLink object
 
 ***
 
 # 27. Get All ReqLinks
 
-Get all the reqLinks
+Get all the ReqLinks
 
 **URL** : `/req-links`
 
@@ -579,12 +581,12 @@ Get all the reqLinks
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of reqLinks
+**Content** : Array of ReqLinks
 
 ***
 # 28. Get ReqLink By Id]
 
-Get a reqLink by id.
+Get a ReqLink by id.
 
 **URL** : `/req-links/{id}`
 
@@ -597,13 +599,13 @@ Get a reqLink by id.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A reqLink object
+**Content** : A ReqLink object
 
 ***
 
 # 29. Get ReqLinks By Content Search Results
 
-Get a set of reqLinks based on a given set of query parameters filtering out content. If a parameter is set to empty string, it is not used in the search.
+Get a set of ReqLinks based on a given set of query parameters filtering out content. If a parameter is set to empty string, it is not used in the search.
 
 **URL** : `/req-links?title={title}&format={format}&modules={moduleIds}`
 
@@ -620,13 +622,13 @@ Get a set of reqLinks based on a given set of query parameters filtering out con
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of reqLink objects
+**Content** : Array of ReqLink objects
 
 ***
 
 ## 30. Update ReqLink
 
-Update a reqLink
+Update a ReqLink
 
 **URL** : `/req-link/{id}`
 
@@ -634,18 +636,18 @@ Update a reqLink
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : A reqLink object
+**Data Params** : A ReqLink object
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A reqLink object
+**Content** : A ReqLink object
 
 ***
 
 # 31. Delete ReqLink
 
-Delete a reqLink.
+Delete a ReqLink.
 
 **URL** : `/req-link/{id}`
 
@@ -683,7 +685,7 @@ Create a request
 
 # 33. Create Request Links
 
-Create reqLinks for a request
+Create ReqLinks for a request
 
 **URL** : `/requests/{id}/req-links`
 
@@ -691,12 +693,12 @@ Create reqLinks for a request
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : Array of reqLink objects
+**Data Params** : Array of ReqLink objects
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of reqLink objects
+**Content** : Array of ReqLink objects
 
 ***
 
@@ -740,7 +742,7 @@ Get a request by id
 
 # 36. Get Links By Request Id
 
-Get all reqLinks that contain a given request.
+Get all ReqLinks that contain a given request.
 
 **URL** : `/request/{id}/req-links`
 
@@ -753,7 +755,7 @@ Get all reqLinks that contain a given request.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of reqLink objects
+**Content** : Array of ReqLink objects
 
 ***
 
@@ -801,7 +803,7 @@ Update a request
 
 # 39. Update Request Links
 
-Update a set of reqLinks that contain a given request.
+Update a set of ReqLinks that contain a given request.
 
 **URL** : `/requests/{id}/req-links`
 
@@ -809,12 +811,12 @@ Update a set of reqLinks that contain a given request.
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : Array of reqLink objects
+**Data Params** : Array of ReqLink objects
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of reqLink objects
+**Content** : Array of ReqLink objects
 
 ***
 
