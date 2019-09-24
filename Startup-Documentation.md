@@ -15,14 +15,6 @@
     - [5.3. Insert TOC](#31-insert-toc)
     - [5.4. Insert Header Number Sections](#32-insert-header-number-sections)
 
-- [4. Configuration](#4-configuration)
-    - [4.1. Default Settings](#41-default-settings)
-    - [4.2. Unique Settings](#42-unique-settings)
-- [5. Contributors](#5-contributors)
-- [6. What's New?](#6-whats-new)
-- [7. Question](#7-question)
-- [8. License](#8-license)
-- [9. Links](#9-links)
 
 <!-- /TOC -->
  
