@@ -1,3 +1,9 @@
+Important Notes: 
+
+* For simplicity, we only display one object inside of a JSON Array
+
+* 
+
 #### Table of Contents
 <!-- TOC depthFrom:2 -->
 - [0. Create Content](#0-create-content)
@@ -29,14 +35,14 @@
 - [26. Create ReqLink](#26-create-reqlink)
 - [27. Get All ReqLinks](#27-get-all-reqlinks)
 - [28. Get ReqLink By Id](#28-get-reqlink-by-id)
-- [29. Get ReqLinks By Content Search Results](#29-get-reqlinks-by-content-search-results)
+- [29. Get ReqLinks By Request Search Results](#29-get-reqlinks-by-request-search-results)
 - [30. Update ReqLink](#30-update-reqlink)
 - [31. Delete ReqLink](#31-delete-reqlink)
 - [32. Create Request](#32-create-request)
 - [33. Create Request Links](#33-create-content-links)
 - [34. Get All Requests](#34-get-all-content)
 - [35. Get Request By Id](#35-get-content-by-id)
-- [36. Get Links By Request Id](#36-get-links-by-content-id)
+- [36. Get ReqLinks By Request Id](#36-get-reqlinks-by-content-id)
 - [37. Get Requests By Search Results](#37-get-content-by-search-results)
 - [38. Update Request](#38-update-content)
 - [39. Update Request Links](#39-update-content-links)
@@ -53,12 +59,64 @@ Create a new Content object
 
 **URL Params** : None
 
-**Data Params** A Content object
+**Data Params** : 
+
+```json
+{
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "url": "[String]",
+    "links": [
+        {
+            "module": {
+                "id": "[Integer]"
+            }, 
+            "affiliation": "[String]"
+        }
+    ]
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A Content object
+**Content** :
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "url": "[String]",
+    "dateCreated": "[long]",
+    "lastModified": "[long]",
+    "links": [
+        {
+            "id": "[integer]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreated": "[long]",
+                "lastModified": "[long]"
+            },
+            "module": {
+                "id": "[integer]",
+                "subject": "[String]",
+                "created": "[long]",
+                "parents": [
+                    "<Module Array>"
+                ]
+            },
+            "affiliation": "[String]"
+        }
+    ]
+}
+```
 
 ***
 
@@ -72,12 +130,52 @@ Create new Links Connecting a given Content to Modules.
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : Array of Link objects
+**Data Params** :
+
+```json
+[
+    {
+        "content": {
+            "id": "[Integer]"
+        },
+        "module": {
+            "id": "[integer]"
+        }, 
+        "affiliation": "[String]"
+    }
+]
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Link objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        },
+        "affiliation": "[String]"
+    }
+]
+```
 
 ***
 
@@ -96,7 +194,44 @@ Get all Content from the database.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Content objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreated": "[long]",
+        "lastModified": "[long]",
+        "links": [
+            {
+                "id": "[integer]",
+                "content": {
+                    "id": "[Integer]",
+                    "title": "[String]",
+                    "format": "[String]",
+                    "description": "[String]",
+                    "url": "[String]",
+                    "dateCreated": "[long]",
+                    "lastModified": "[long]"
+                },
+                "module": {
+                    "id": "[integer]",
+                    "subject": "[String]",
+                    "created": "[long]",
+                    "parents": [
+                        "<Module Array>"
+                    ]
+                },
+                "affiliation": "[String]"
+            }
+        ]
+    }
+]
+```
 
 ***
 
@@ -115,7 +250,42 @@ Get a specific Content from the database.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A Content object
+**Content** : 
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "url": "[String]",
+    "dateCreated": "[long]",
+    "lastModified": "[long]",
+    "links": [
+        {
+            "id": "[integer]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreated": "[long]",
+                "lastModified": "[long]"
+            },
+            "module": {
+                "id": "[integer]",
+                "subject": "[String]",
+                "created": "[long]",
+                "parents": [
+                    "<Module Array>"
+                ]
+            },
+            "affiliation": "[String]"
+        }
+    ]
+}
+```
 
 ***
 
@@ -134,7 +304,33 @@ Get all Links that contain a specific Content.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Link objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        },
+        "affiliation": "[String]"
+    }
+]
+```
 
 ***
 
@@ -157,7 +353,44 @@ Get a set of content based on a given set of query parameters. If a parameter is
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Content objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreated": "[long]",
+        "lastModified": "[long]",
+        "links": [
+            {
+                "id": "[integer]",
+                "content": {
+                    "id": "[Integer]",
+                    "title": "[String]",
+                    "format": "[String]",
+                    "description": "[String]",
+                    "url": "[String]",
+                    "dateCreated": "[long]",
+                    "lastModified": "[long]"
+                },
+                "module": {
+                    "id": "[integer]",
+                    "subject": "[String]",
+                    "created": "[long]",
+                    "parents": [
+                        "<Module Array>"
+                    ]
+                },
+                "affiliation": "[String]"
+            }
+        ]
+    }
+]
+```
 
 ***
 
@@ -171,12 +404,36 @@ Update and existing Content Object.
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** A Content object
+**Data Params** :
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "url": "[String]",
+    "dateCreated": "[long]",
+    "lastModified": "[long]",
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A Content object
+**Content** : 
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "url": "[String]",
+    "dateCreated": "[long]",
+    "lastModified": "[long]",
+}
+```
 
 ***
 
@@ -190,12 +447,64 @@ Update a set of Links that contain a given Content.
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : Array of Link objects
+**Data Params** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        },
+        "affiliation": "[String]"
+    }
+]
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Link objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        },
+        "affiliation": "[String]"
+    }
+]
+```
 
 ***
 
@@ -228,12 +537,49 @@ Create a Link
 
 **URL Params** : None
 
-**Data Params** : A Link object
+**Data Params** : 
+
+```json
+{
+    "content": {
+        "id": "[Integer]",
+
+    },
+    "module": {
+        "id": "[integer]",
+    }, 
+    "affiliation": "[String]"
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A Link object
+**Content** : 
+
+```json
+{
+    "id": "[integer]",
+    "content": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreated": "[long]",
+        "lastModified": "[long]"
+    },
+    "module": {
+        "id": "[integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ]
+    }, 
+    "affiliation": "[String]"
+}
+```
 
 ***
 
@@ -252,7 +598,33 @@ Get all links.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Link objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }, 
+        "affiliation": "[String]"
+    }
+]
+```
 
 ***
 
@@ -271,7 +643,31 @@ Get a specific Link by id.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A Link object
+**Content** : 
+
+```json
+{
+    "id": "[integer]",
+    "content": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreated": "[long]",
+        "lastModified": "[long]"
+    },
+    "module": {
+        "id": "[integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ]
+    },
+    "affiliation": "[String]"
+}
+```
 
 ***
 
@@ -294,7 +690,33 @@ Get a set of Links based on a given set of query parameters filtering out Conten
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Link objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        },
+        "affiliation": "[String]"
+    }
+]
+```
 
 ***
 
@@ -308,12 +730,60 @@ Update a Link.
 
 **URL Params** : `{id} = [integer]
 
-**Data Params** : A Link object
+**Data Params** : 
+
+```json
+{
+    "id": "[integer]",
+    "content": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreated": "[long]",
+        "lastModified": "[long]"
+    },
+    "module": {
+        "id": "[integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ]
+    },
+    "affiliation": "[String]"
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A Link object
+**Content** : 
+
+```json
+{
+    "id": "[integer]",
+    "content": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreated": "[long]",
+        "lastModified": "[long]"
+    },
+    "module": {
+        "id": "[integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ]
+    },
+    "affiliation": "[String]"
+}
+```
 
 ***
 
@@ -338,7 +808,7 @@ Delete a specific Link.
 
 # 15. Get Log
 
-Get a log
+Get pipe build log
 
 **URL** : `/log`
 
@@ -351,7 +821,7 @@ Get a log
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : The Log
+**Content** : The Pipe Build Log
 
 ***
 
@@ -384,12 +854,34 @@ Create a Module.
 
 **URL Params** : None
 
-**Data Params** : A Module object
+**Data Params** : 
+
+```json
+{
+    "subject": "[String]",
+    "parents": [
+        {
+            "id": "[Integer]"
+        }
+    ]
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A Module object
+**Content** : 
+
+```json
+{
+    "id": "[Integer]",
+    "subject": "[String]",
+    "created": "[long]",
+    "parents": [
+        "<Module Array>"
+    ]
+}
+```
 
 ***
 
@@ -408,7 +900,29 @@ Get all of the Modules
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Module objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[Integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ],
+        "children": [
+            "<Module Array>"
+        ],
+        "links": [
+            "<Link Array>"
+        ],
+        "reqLinks": [
+            "<ReqLink Array>"
+        ]
+    }
+]
+```
 
 ***
 # 19. Get Module By Id
@@ -426,7 +940,27 @@ Get a Module by id.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Module objects
+**Content** : 
+
+```json
+{
+    "id": "[Integer]",
+    "subject": "[String]",
+    "created": "[long]",
+    "parents": [
+        "<Module Array>"
+    ],
+    "children": [
+        "<Module Array>"
+    ],
+    "links": [
+        "<Link Array>"
+    ],
+    "reqLinks": [
+        "<ReqLink Array>"
+    ]
+}
+```
 
 ***
 
@@ -445,7 +979,29 @@ Get all Modules without any parents.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Module objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[Integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ],
+        "children": [
+            "<Module Array>"
+        ],
+        "links": [
+            "<Link Array>"
+        ],
+        "reqLinks": [
+            "<ReqLink Array>"
+        ]
+    }
+]
+```
 
 ***
 
@@ -464,7 +1020,29 @@ Get the children of a Module.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Module objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[Integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ],
+        "children": [
+            "<Module Array>"
+        ],
+        "links": [
+            "<Link Array>"
+        ],
+        "reqLinks": [
+            "<ReqLink Array>"
+        ]
+    }
+]
+```
 
 ***
 
@@ -483,13 +1061,38 @@ Get all Links that contain a Module
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of Link objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }
+    }
+]
+```
 
 ***
 
-# 23. Get ReqLinks By Module Id]
+# 23. Get ReqLinks By Module Id
 
-Get all ReqLinks that contain a Module.
+Get all ReqLinks that contain a given Module.
 
 **URL** : `/modules/{id}/req-links`
 
@@ -502,7 +1105,40 @@ Get all ReqLinks that contain a Module.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of ReqLink objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "request": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreate": "[long]",
+                "lastModified": "[long]"
+            },
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }
+    }
+]
+```
 
 ***
 
@@ -516,12 +1152,34 @@ Update a Module.
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : A Module object
+**Data Params** :
+
+```json
+{
+    "id": "[Integer]",
+    "subject": "[String]",
+    "created": "[long]",
+    "parents": [
+        "<Module Array>"
+    ]
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A Module object
+**Content** : 
+
+```json
+{
+    "id": "[Integer]",
+    "subject": "[String]",
+    "created": "[long]",
+    "parents": [
+        "<Module Array>"
+    ]
+}
+```
 
 ***
 
@@ -557,12 +1215,54 @@ Create a ReqLink.
 
 **URL Params** : None
 
-**Data Params** : A ReqLink object
+**Data Params** : 
+
+```json
+{
+    "request": {
+        "id": "[Integer]"
+    },
+    "module": {
+        "id": "[integer]"
+    }
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A ReqLink object
+**Content** : 
+
+```json
+{
+    "id": "[integer]",
+    "request": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreate": "[long]",
+            "lastModified": "[long]"
+        },
+        "dateCreated": "[long]",
+        "lastModified": "[long]"
+    },
+    "module": {
+        "id": "[integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ]
+    }
+}
+```
 
 ***
 
@@ -581,10 +1281,43 @@ Get all the ReqLinks
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of ReqLinks
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "request": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreate": "[long]",
+                "lastModified": "[long]"
+            },
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }
+    }
+]
+```
 
 ***
-# 28. Get ReqLink By Id]
+# 28. Get ReqLink By Id
 
 Get a ReqLink by id.
 
@@ -599,11 +1332,42 @@ Get a ReqLink by id.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A ReqLink object
+**Content** : 
+
+```json
+{
+    "id": "[integer]",
+    "request": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreate": "[long]",
+            "lastModified": "[long]"
+        },
+        "dateCreated": "[long]",
+        "lastModified": "[long]"
+    },
+    "module": {
+        "id": "[integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ]
+    }
+}
+```
 
 ***
 
-# 29. Get ReqLinks By Content Search Results
+# 29. Get ReqLinks By Request Search Results
 
 Get a set of ReqLinks based on a given set of query parameters filtering out content. If a parameter is set to empty string, it is not used in the search.
 
@@ -622,7 +1386,40 @@ Get a set of ReqLinks based on a given set of query parameters filtering out con
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of ReqLink objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "request": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreate": "[long]",
+                "lastModified": "[long]"
+            },
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }
+    }
+]
+```
 
 ***
 
@@ -636,12 +1433,74 @@ Update a ReqLink
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : A ReqLink object
+**Data Params** : 
+
+```json
+{
+    "id": "[integer]",
+    "request": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreate": "[long]",
+            "lastModified": "[long]"
+        },
+        "dateCreated": "[long]",
+        "lastModified": "[long]"
+    },
+    "module": {
+        "id": "[integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ]
+    }
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A ReqLink object
+**Content** : 
+
+```json
+{
+    "id": "[integer]",
+    "request": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreate": "[long]",
+            "lastModified": "[long]"
+        },
+        "dateCreated": "[long]",
+        "lastModified": "[long]"
+    },
+    "module": {
+        "id": "[integer]",
+        "subject": "[String]",
+        "created": "[long]",
+        "parents": [
+            "<Module Array>"
+        ]
+    }
+}
+```
 
 ***
 
@@ -674,12 +1533,50 @@ Create a request
 
 **URL Params** : None
 
-**Data Params** : None
+**Data Params** : 
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "content": {
+        "id": "[Integer]"
+    },
+    "reqLinks": [
+    	"<ReqLink Array>"	
+    ]
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A request object
+**Content** :
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "content": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreate": "[long]",
+        "lastModified": "[long]"
+    },
+    "dateCreated": "[long]",
+    "lastModified": "[long]",
+    "reqLinks": [
+    	"<ReqLink Array>"	
+    ]
+}
+```
 
 ***
 
@@ -693,12 +1590,58 @@ Create ReqLinks for a request
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : Array of ReqLink objects
+**Data Params** : 
+
+```json
+[
+    {
+        "request": {
+            "id": "[Integer]"
+        },
+        "module": {
+            "id": "[integer]"
+        }
+    }
+]
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of ReqLink objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "request": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreate": "[long]",
+                "lastModified": "[long]"
+            },
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }
+    }
+]
+```
 
 ***
 
@@ -717,7 +1660,32 @@ Get all the requests
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of request objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreate": "[long]",
+            "lastModified": "[long]"
+        },
+        "dateCreated": "[long]",
+        "lastModified": "[long]",
+        "reqLinks": [
+            "<ReqLink Array>"
+        ]
+    }
+]
+```
 
 ***
 
@@ -736,11 +1704,34 @@ Get a request by id
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A request object
+**Content** : 
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "content": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreate": "[long]",
+        "lastModified": "[long]"
+    },
+    "dateCreated": "[long]",
+    "lastModified": "[long]",
+    "reqLinks": [
+    	"<ReqLink Array>"	
+    ]
+}
+```
 
 ***
 
-# 36. Get Links By Request Id
+# 36. Get ReqLinks By Request Id
 
 Get all ReqLinks that contain a given request.
 
@@ -755,7 +1746,40 @@ Get all ReqLinks that contain a given request.
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of ReqLink objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "request": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreate": "[long]",
+                "lastModified": "[long]"
+            },
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }
+    }
+]
+```
 
 ***
 
@@ -778,7 +1802,32 @@ Get a set of requests based on a given set of query parameters. If a parameter i
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of request objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "content": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "url": "[String]",
+            "dateCreate": "[long]",
+            "lastModified": "[long]"
+        },
+        "dateCreated": "[long]",
+        "lastModified": "[long]",
+        "reqLinks": [
+            "<ReqLink Array>"
+        ]
+    }
+]
+```
 
 ***
 
@@ -792,12 +1841,52 @@ Update a request
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : A request object
+**Data Params** : 
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "content": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreate": "[long]",
+        "lastModified": "[long]"
+    },
+    "dateCreated": "[long]",
+    "lastModified": "[long]",
+}
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : A request object
+**Content** : 
+
+```json
+{
+    "id": "[Integer]",
+    "title": "[String]",
+    "format": "[String]",
+    "description": "[String]",
+    "content": {
+        "id": "[Integer]",
+        "title": "[String]",
+        "format": "[String]",
+        "description": "[String]",
+        "url": "[String]",
+        "dateCreate": "[long]",
+        "lastModified": "[long]"
+    },
+    "dateCreated": "[long]",
+    "lastModified": "[long]"
+}
+```
 
 ***
 
@@ -811,12 +1900,78 @@ Update a set of ReqLinks that contain a given request.
 
 **URL Params** : `{id} = [integer]`
 
-**Data Params** : Array of ReqLink objects
+**Data Params** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "request": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreate": "[long]",
+                "lastModified": "[long]"
+            },
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }
+    }
+]
+```
 
 ## Success Response
 
 **Code** : `200 OK`<br/>
-**Content** : Array of ReqLink objects
+**Content** : 
+
+```json
+[
+    {
+        "id": "[integer]",
+        "request": {
+            "id": "[Integer]",
+            "title": "[String]",
+            "format": "[String]",
+            "description": "[String]",
+            "content": {
+                "id": "[Integer]",
+                "title": "[String]",
+                "format": "[String]",
+                "description": "[String]",
+                "url": "[String]",
+                "dateCreate": "[long]",
+                "lastModified": "[long]"
+            },
+            "dateCreated": "[long]",
+            "lastModified": "[long]"
+        },
+        "module": {
+            "id": "[integer]",
+            "subject": "[String]",
+            "created": "[long]",
+            "parents": [
+                "<Module Array>"
+            ]
+        }
+    }
+]
+```
 
 ***
 
