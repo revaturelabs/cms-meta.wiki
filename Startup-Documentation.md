@@ -101,7 +101,7 @@ Please have the following downloaded and installed before continuing:
 # 3. Generate Local Database
  0. Note: you can replace `postdb` with whatever you want to call your database image.
 
- 1. Navigate to the CMSforce root folder. Ensure that there is a `scripts` folder.
+ 1. Navigate to the cms-content-service root folder. Ensure that there is a `scripts` folder.
 
  2. Build the image
 
