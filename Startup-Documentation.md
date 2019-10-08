@@ -54,12 +54,9 @@ Please have the following downloaded and installed before continuing:
 
       [meta git](https://github.com/mateodelnorte/meta "meta project GitHub") is a project for managing multi-project systems and repositories. CMS is a multi-repository project. Hence, the usage of meta.
 
-9. Checkout from the new main branch.
+9. Checkout from the dev branch, creating a new branch for each feature
 
-     Direct interaction with the `dev` branch is restricted, 
-     so a new branch must be created to interact with existing code.
-
-     Your trainer should have designated a new main branch.
+     Direct interaction with the `dev` branch is restricted.
 
      ```
      git checkout [new-branch-name]
@@ -67,18 +64,17 @@ Please have the following downloaded and installed before continuing:
 
      Replace `[new-branch-name]` with the new branch name.
 
-10. Create a new branch for each feature:
-
-     All new branches should branch off of the new main branch to avoid merge conflicts.
-
      in each repository (except cms-config): 
      ```
      git checkout -b [name-of-new-branch]
      ```
 
      There should be one shared branch per feature.  
+     Make sure to pull changes from the dev branch into your feature branch regularly to avoid merge conflicts.
+
 
 # 2. Install Docker
+- Docker is used to set up a postgres database; this section can be skipped if you use an RDS
 
 ### 1. Windows 10
 
