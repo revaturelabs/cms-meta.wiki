@@ -74,7 +74,7 @@ Please have the following downloaded and installed before continuing:
 
 
 # 2. Install Docker
-- Docker is used to set up a postgres database; this section can be skipped if you use an RDS
+- Docker is used to set up a postgres database; **this section can be skipped if you use an RDS**
 
 ### 1. Windows 10
 
