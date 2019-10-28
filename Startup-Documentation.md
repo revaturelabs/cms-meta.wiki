@@ -197,45 +197,86 @@ You do not need to do the steps for each of these sections. The following instru
    4. Run the services in this order: Eureka, Config Server, MicroZ (Zuul), Content Service (may show up as CMSforce).
     
 ## 4.3 Set up STS
-  1. In STS, go to File -> Open Projects from the file system
+   1. In STS, go to File -> Import...
 
-   2. Import all projects from cms-meta
+   2. Choose "Existing Maven Projects"
+
+   3. Click "Browse..."
+
+   4. Select the "cms-meta" dircetory which you cloned. You should see 4 pom.xml files
+
+   5. Select all four pom.xml files.
+
+   6. Click "Finish"
+
+   7. You should have a "CMSforce", "CMSforceMicro-Eureka", "CMSforceMicroz", and "ConfigServer" project in STS
+
+
+# 5. Run Configuration
 
 ## Note
 Only run the following projects through one IDE.
 
-# 5. Run Servers
-TL:DR: Eureka -> Config -> Zuul -> Content
 ## 5.1 Eureka Default Zone
-* Discovery service
-* Right-click on the service, run as configurations, make sure that it is showing the correct service, navigate to the environment variables tab
+* Right-click on the "CMSforceMicro-Eureka" project
+* Click "run as" -> "Run configurations..."
+* Double click "Spring Boot App"
+* Enter "Eureka" in the name box
+* Select "CMSforceMicro-Eureka"
+* Click "Search..."
+* Select "CmSforceMicroEurekaApplication"
+* Select OK
+* Click the "Environment" tab
 * Add **spring_profiles_active** as the name and **local** as the value
+* Click "Apply"
+* Click "Close"
 
 ## 5.2 Config Server
-* Centralized configuration
-* Navigate to the environment variables tab
-* Add **spring_profiles_active** - local
+* Right-click on the "ConfigServer" project
+* Click "run as" -> "Run configurations..."
+* Double click "Spring Boot App"
+* Enter "Config Server" in the name box
+* Select "ConfigServer"
+* Click "Search..."
+* Select "CMSforceConfigServer"
+* Select OK
+* Click the "Environment" tab
+* Add **spring_profiles_active** as the name and **local** as the value
+* Click "Apply"
+* Click "Close"
 
 ## 5.3 Zuul Default Zone
-* You'll want to set your Zuul's defautZone to wherever you are hosting your Eureka(discovery) server.
-* Navigate to the environment variables tab
-* Add **spring_profiles_active** - local
+* Right-click on the "CMSforceMicroz" project
+* Click "run as" -> "Run configurations..."
+* Double click "Spring Boot App"
+* Enter "Zuul" in the name box
+* Select "CMSforceMicroz"
+* Click "Search..."
+* Select "CmSforceMicrozApplication"
+* Select OK
+* Click the "Environment" tab
+* Add **spring_profiles_active** as the name and **local** as the value
+* Click "Apply"
+* Click "Close"
 
 ## 5.4 Application Server (CMSForce)
-* Content service
-* Navigate to the environment variables tab
-* Add **spring_profiles_active** - local
-
-### Setup Content Service Environment Variables
-Add the following to the environment variables tab:
-* **DB_URL** - Url connection to the database
-
-     * [See here for how to format your database URL](https://www.ibm.com/support/knowledgecenter/en/SSEP7J_10.1.1/com.ibm.swg.ba.cognos.vvm_ag_guide.10.1.1.doc/c_ag_samjdcurlform.html)
-
-* **DB_USER** - Username for the database
-* **DB_PASS** - Password for the database
-* **EUREKA_URL** - Url to the discovery service
-* **spring_profiles_active** - local
+* Right-click on the "CMSforce" project
+* Click "run as" -> "Run configurations..."
+* Double click "Spring Boot App"
+* Enter "CMSforce" in the name box
+* Select "CMSforce"
+* Click "Search..."
+* Select "CmSforceApplication"
+* Select OK
+* Click the "Environment" tab
+* Add **spring_profiles_active** as the name and **local** as the value
+* Add **DB_URL** as the name and Url connection to the database as the value
+* Add **DB_USER** as the name and Username for the database as the value
+* Add **DB_PASS** as the name and Password for the database as the value
+* Add **EUREKA_URL** as the name and Url to the discovery service as the value. ie localhost:8761
+* Add **spring_profiles_active** as the name and local as the value
+* Click "Apply"
+* Click "Close"
 
 ### Authentication-Service
 * User service
@@ -244,14 +285,36 @@ Add the following to the environment variables tab:
 * Add **spring_profiles_active** - local
 
 ## Run the services:
+  TL:DR: Eureka -> Config -> Zuul -> Content
   - If you set up windows, or OS environment variables, you will have to restart STS for it to have access to the OS environment variables if STS was running during setup.
   - In STS, all of the services must be ran as a Spring Boot App
-   1. Run -> Run Configurations -> Profile: local -> Apply for all 4 services
-   2. Run Eureka Discovery Service
-   3. Run Config Server
-   4. Run Zuul Gateway Service
-   5. Run Content Service (again, may go by CMSforce in your IDE)
-   6. Run Authentication-Service (batches are not currently (Sep 2019) responsible for Authentication)
+
+
+ ### Run Eureka
+   * Run -> Run Configurations...
+   * Click "Eureka" from the left-hand menu.
+   * Click Run
+   * Wait for Service to startup completely before moving on.
+
+ ### Run Config Server
+   * Run -> Run Configurations...
+   * Click "Config Server" from the left-hand menu.
+   * Click Run
+   * Wait for Service to startup completely before moving on.
+
+ ### Run Zuul
+   * Run -> Run Configurations...
+   * Click "Zuul" from the left-hand menu.
+   * Click Run
+   * Wait for Service to startup completely before moving on.
+
+ ### Run CMSforce
+   * Run -> Run Configurations...
+   * Click "CMSforce" from the left-hand menu.
+   * Click Run
+   * Wait for Service to startup completely before moving on.
+
+   **Run Authentication-Service (batches are not currently (Sep 2019) responsible for Authentication)**
 
 ## Run the Angular front end
   1. In a command line, navigate to the frontend directory of cms-meta
